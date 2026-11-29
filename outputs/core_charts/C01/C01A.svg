@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-11-28T00:22:36.478664</dc:date>
+    <dc:date>2026-11-29T15:21:03.965294</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -1056,9 +1056,9 @@ L 663.510725 201.615898
 L 701.094725 184.176367 
 L 738.678725 187.81454 
 L 776.262725 164.442105 
-" clip-path="url(#p90e35bcbf3)" style="fill: none; stroke: #22577a; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p42c077b891)" style="fill: none; stroke: #22577a; stroke-width: 2; stroke-linecap: square"/>
     <defs>
-     <path id="ma1dadb108d" d="M 0 2 
+     <path id="mc10008e9ce" d="M 0 2 
 C 0.530406 2 1.03916 1.789267 1.414214 1.414214 
 C 1.789267 1.03916 2 0.530406 2 0 
 C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214 
@@ -1070,27 +1070,27 @@ C -1.03916 1.789267 -0.530406 2 0 2
 z
 " style="stroke: #22577a"/>
     </defs>
-    <g clip-path="url(#p90e35bcbf3)">
-     <use xlink:href="#ma1dadb108d" x="62.166725" y="326.087968" style="fill: #22577a; stroke: #22577a"/>
-     <use xlink:href="#ma1dadb108d" x="99.750725" y="323.294588" style="fill: #22577a; stroke: #22577a"/>
-     <use xlink:href="#ma1dadb108d" x="137.334725" y="319.818961" style="fill: #22577a; stroke: #22577a"/>
-     <use xlink:href="#ma1dadb108d" x="174.918725" y="313.692531" style="fill: #22577a; stroke: #22577a"/>
-     <use xlink:href="#ma1dadb108d" x="212.502725" y="315.927351" style="fill: #22577a; stroke: #22577a"/>
-     <use xlink:href="#ma1dadb108d" x="250.086725" y="311.270143" style="fill: #22577a; stroke: #22577a"/>
-     <use xlink:href="#ma1dadb108d" x="287.670725" y="302.980706" style="fill: #22577a; stroke: #22577a"/>
-     <use xlink:href="#ma1dadb108d" x="325.254725" y="293.641488" style="fill: #22577a; stroke: #22577a"/>
-     <use xlink:href="#ma1dadb108d" x="362.838725" y="286.996906" style="fill: #22577a; stroke: #22577a"/>
-     <use xlink:href="#ma1dadb108d" x="400.422725" y="280.489711" style="fill: #22577a; stroke: #22577a"/>
-     <use xlink:href="#ma1dadb108d" x="438.006725" y="274.474675" style="fill: #22577a; stroke: #22577a"/>
-     <use xlink:href="#ma1dadb108d" x="475.590725" y="267.292764" style="fill: #22577a; stroke: #22577a"/>
-     <use xlink:href="#ma1dadb108d" x="513.174725" y="251.60975" style="fill: #22577a; stroke: #22577a"/>
-     <use xlink:href="#ma1dadb108d" x="550.758725" y="242.184043" style="fill: #22577a; stroke: #22577a"/>
-     <use xlink:href="#ma1dadb108d" x="588.342725" y="230.622431" style="fill: #22577a; stroke: #22577a"/>
-     <use xlink:href="#ma1dadb108d" x="625.926725" y="222.076098" style="fill: #22577a; stroke: #22577a"/>
-     <use xlink:href="#ma1dadb108d" x="663.510725" y="201.615898" style="fill: #22577a; stroke: #22577a"/>
-     <use xlink:href="#ma1dadb108d" x="701.094725" y="184.176367" style="fill: #22577a; stroke: #22577a"/>
-     <use xlink:href="#ma1dadb108d" x="738.678725" y="187.81454" style="fill: #22577a; stroke: #22577a"/>
-     <use xlink:href="#ma1dadb108d" x="776.262725" y="164.442105" style="fill: #22577a; stroke: #22577a"/>
+    <g clip-path="url(#p42c077b891)">
+     <use xlink:href="#mc10008e9ce" x="62.166725" y="326.087968" style="fill: #22577a; stroke: #22577a"/>
+     <use xlink:href="#mc10008e9ce" x="99.750725" y="323.294588" style="fill: #22577a; stroke: #22577a"/>
+     <use xlink:href="#mc10008e9ce" x="137.334725" y="319.818961" style="fill: #22577a; stroke: #22577a"/>
+     <use xlink:href="#mc10008e9ce" x="174.918725" y="313.692531" style="fill: #22577a; stroke: #22577a"/>
+     <use xlink:href="#mc10008e9ce" x="212.502725" y="315.927351" style="fill: #22577a; stroke: #22577a"/>
+     <use xlink:href="#mc10008e9ce" x="250.086725" y="311.270143" style="fill: #22577a; stroke: #22577a"/>
+     <use xlink:href="#mc10008e9ce" x="287.670725" y="302.980706" style="fill: #22577a; stroke: #22577a"/>
+     <use xlink:href="#mc10008e9ce" x="325.254725" y="293.641488" style="fill: #22577a; stroke: #22577a"/>
+     <use xlink:href="#mc10008e9ce" x="362.838725" y="286.996906" style="fill: #22577a; stroke: #22577a"/>
+     <use xlink:href="#mc10008e9ce" x="400.422725" y="280.489711" style="fill: #22577a; stroke: #22577a"/>
+     <use xlink:href="#mc10008e9ce" x="438.006725" y="274.474675" style="fill: #22577a; stroke: #22577a"/>
+     <use xlink:href="#mc10008e9ce" x="475.590725" y="267.292764" style="fill: #22577a; stroke: #22577a"/>
+     <use xlink:href="#mc10008e9ce" x="513.174725" y="251.60975" style="fill: #22577a; stroke: #22577a"/>
+     <use xlink:href="#mc10008e9ce" x="550.758725" y="242.184043" style="fill: #22577a; stroke: #22577a"/>
+     <use xlink:href="#mc10008e9ce" x="588.342725" y="230.622431" style="fill: #22577a; stroke: #22577a"/>
+     <use xlink:href="#mc10008e9ce" x="625.926725" y="222.076098" style="fill: #22577a; stroke: #22577a"/>
+     <use xlink:href="#mc10008e9ce" x="663.510725" y="201.615898" style="fill: #22577a; stroke: #22577a"/>
+     <use xlink:href="#mc10008e9ce" x="701.094725" y="184.176367" style="fill: #22577a; stroke: #22577a"/>
+     <use xlink:href="#mc10008e9ce" x="738.678725" y="187.81454" style="fill: #22577a; stroke: #22577a"/>
+     <use xlink:href="#mc10008e9ce" x="776.262725" y="164.442105" style="fill: #22577a; stroke: #22577a"/>
     </g>
    </g>
    <g id="line2d_14">
@@ -1114,36 +1114,36 @@ L 663.510725 227.731323
 L 701.094725 216.183737 
 L 738.678725 226.894502 
 L 776.262725 208.808867 
-" clip-path="url(#p90e35bcbf3)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #b86e24; stroke-width: 2"/>
+" clip-path="url(#p42c077b891)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #b86e24; stroke-width: 2"/>
     <defs>
-     <path id="m91bbcf85be" d="M -2 2 
+     <path id="m5d062f74f2" d="M -2 2 
 L 2 2 
 L 2 -2 
 L -2 -2 
 z
 " style="stroke: #b86e24; stroke-linejoin: miter"/>
     </defs>
-    <g clip-path="url(#p90e35bcbf3)">
-     <use xlink:href="#m91bbcf85be" x="62.166725" y="325.33531" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
-     <use xlink:href="#m91bbcf85be" x="99.750725" y="321.827083" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
-     <use xlink:href="#m91bbcf85be" x="137.334725" y="315.531195" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
-     <use xlink:href="#m91bbcf85be" x="174.918725" y="309.725411" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
-     <use xlink:href="#m91bbcf85be" x="212.502725" y="312.860865" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
-     <use xlink:href="#m91bbcf85be" x="250.086725" y="306.493378" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
-     <use xlink:href="#m91bbcf85be" x="287.670725" y="298.491229" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
-     <use xlink:href="#m91bbcf85be" x="325.254725" y="296.149305" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
-     <use xlink:href="#m91bbcf85be" x="362.838725" y="289.786917" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
-     <use xlink:href="#m91bbcf85be" x="400.422725" y="283.99946" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
-     <use xlink:href="#m91bbcf85be" x="438.006725" y="277.864757" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
-     <use xlink:href="#m91bbcf85be" x="475.590725" y="274.436781" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
-     <use xlink:href="#m91bbcf85be" x="513.174725" y="261.642807" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
-     <use xlink:href="#m91bbcf85be" x="550.758725" y="253.534263" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
-     <use xlink:href="#m91bbcf85be" x="588.342725" y="248.191113" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
-     <use xlink:href="#m91bbcf85be" x="625.926725" y="248.549902" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
-     <use xlink:href="#m91bbcf85be" x="663.510725" y="227.731323" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
-     <use xlink:href="#m91bbcf85be" x="701.094725" y="216.183737" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
-     <use xlink:href="#m91bbcf85be" x="738.678725" y="226.894502" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
-     <use xlink:href="#m91bbcf85be" x="776.262725" y="208.808867" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
+    <g clip-path="url(#p42c077b891)">
+     <use xlink:href="#m5d062f74f2" x="62.166725" y="325.33531" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
+     <use xlink:href="#m5d062f74f2" x="99.750725" y="321.827083" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
+     <use xlink:href="#m5d062f74f2" x="137.334725" y="315.531195" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
+     <use xlink:href="#m5d062f74f2" x="174.918725" y="309.725411" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
+     <use xlink:href="#m5d062f74f2" x="212.502725" y="312.860865" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
+     <use xlink:href="#m5d062f74f2" x="250.086725" y="306.493378" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
+     <use xlink:href="#m5d062f74f2" x="287.670725" y="298.491229" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
+     <use xlink:href="#m5d062f74f2" x="325.254725" y="296.149305" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
+     <use xlink:href="#m5d062f74f2" x="362.838725" y="289.786917" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
+     <use xlink:href="#m5d062f74f2" x="400.422725" y="283.99946" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
+     <use xlink:href="#m5d062f74f2" x="438.006725" y="277.864757" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
+     <use xlink:href="#m5d062f74f2" x="475.590725" y="274.436781" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
+     <use xlink:href="#m5d062f74f2" x="513.174725" y="261.642807" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
+     <use xlink:href="#m5d062f74f2" x="550.758725" y="253.534263" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
+     <use xlink:href="#m5d062f74f2" x="588.342725" y="248.191113" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
+     <use xlink:href="#m5d062f74f2" x="625.926725" y="248.549902" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
+     <use xlink:href="#m5d062f74f2" x="663.510725" y="227.731323" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
+     <use xlink:href="#m5d062f74f2" x="701.094725" y="216.183737" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
+     <use xlink:href="#m5d062f74f2" x="738.678725" y="226.894502" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
+     <use xlink:href="#m5d062f74f2" x="776.262725" y="208.808867" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
     </g>
    </g>
    <g id="patch_3">
@@ -1628,7 +1628,7 @@ L 346.394219 113.202956
 L 356.394219 113.202956 
 " style="fill: none; stroke: #22577a; stroke-width: 2; stroke-linecap: square"/>
      <g>
-      <use xlink:href="#ma1dadb108d" x="346.394219" y="113.202956" style="fill: #22577a; stroke: #22577a"/>
+      <use xlink:href="#mc10008e9ce" x="346.394219" y="113.202956" style="fill: #22577a; stroke: #22577a"/>
      </g>
     </g>
     <g id="text_25">
@@ -1871,7 +1871,7 @@ L 441.233281 113.202956
 L 451.233281 113.202956 
 " style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #b86e24; stroke-width: 2"/>
      <g>
-      <use xlink:href="#m91bbcf85be" x="441.233281" y="113.202956" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
+      <use xlink:href="#m5d062f74f2" x="441.233281" y="113.202956" style="fill: #b86e24; stroke: #b86e24; stroke-linejoin: miter"/>
      </g>
     </g>
     <g id="text_26">
@@ -4240,115 +4240,74 @@ z
    </g>
   </g>
   <g id="text_93">
-   <!-- C01A · Xu hướng xuất khẩu và nhập khẩu -->
-   <g style="fill: #222222" transform="translate(224.859219 25.453125) scale(0.18 -0.18)">
+   <!-- Xuất khẩu tăng 13.5 lần; nhập khẩu tăng 9.5 lần -->
+   <g style="fill: #222222" transform="translate(197.690469 25.453125) scale(0.18 -0.18)">
     <defs>
-     <path id="BricolageGrotesque-14ptBold-41" d="M 115 0 
-L 1562 4224 
-L 2906 4224 
-L 4352 0 
-L 3354 0 
-L 2285 3494 
-L 2189 3494 
-L 1114 0 
-L 115 0 
+     <path id="BricolageGrotesque-14ptBold-103" d="M 1210 -90 
+Q 928 -90 710 22 
+Q 493 134 371 345 
+Q 250 557 250 870 
+Q 250 1146 355 1331 
+Q 461 1517 665 1632 
+Q 870 1747 1171 1824 
+Q 1472 1901 1856 1958 
+Q 2061 1990 2192 2019 
+Q 2323 2048 2387 2115 
+Q 2451 2182 2451 2310 
+Q 2451 2490 2323 2618 
+Q 2195 2746 1920 2746 
+Q 1734 2746 1577 2682 
+Q 1421 2618 1309 2490 
+Q 1197 2362 1146 2163 
+L 333 2413 
+Q 410 2675 554 2867 
+Q 698 3059 902 3190 
+Q 1107 3322 1369 3386 
+Q 1632 3450 1939 3450 
+Q 2432 3450 2742 3293 
+Q 3053 3136 3206 2806 
+Q 3360 2477 3360 1958 
+L 3360 1382 
+Q 3360 1158 3369 928 
+Q 3379 698 3395 464 
+Q 3411 230 3430 0 
+L 2618 0 
+Q 2592 160 2569 368 
+Q 2547 576 2534 787 
+L 2419 787 
+Q 2330 544 2163 345 
+Q 1997 147 1757 28 
+Q 1517 -90 1210 -90 
 z
-M 928 832 
-L 928 1459 
-L 3674 1459 
-L 3674 832 
-L 928 832 
+M 1600 576 
+Q 1722 576 1846 621 
+Q 1971 666 2089 746 
+Q 2208 826 2307 947 
+Q 2406 1069 2470 1222 
+L 2458 1760 
+L 2605 1728 
+Q 2490 1645 2336 1597 
+Q 2182 1549 2019 1523 
+Q 1856 1498 1696 1466 
+Q 1536 1434 1411 1382 
+Q 1286 1331 1212 1244 
+Q 1139 1158 1139 1005 
+Q 1139 806 1267 691 
+Q 1395 576 1600 576 
 z
-" transform="scale(0.015625)"/>
-     <path id="BricolageGrotesque-14ptBold-b7" d="M 742 1645 
-Q 442 1645 291 1773 
-Q 141 1901 141 2170 
-Q 141 2445 291 2573 
-Q 442 2701 742 2701 
-Q 1050 2701 1200 2573 
-Q 1350 2445 1350 2170 
-Q 1350 1645 742 1645 
-z
-" transform="scale(0.015625)"/>
-     <path id="BricolageGrotesque-14ptBold-1b0" d="M 1562 -90 
-Q 973 -90 675 310 
-Q 378 710 378 1530 
-L 378 3360 
-L 1299 3360 
-L 1299 1645 
-Q 1299 1152 1446 912 
-Q 1594 672 1894 672 
-Q 2074 672 2208 761 
-Q 2342 851 2438 1011 
-Q 2534 1171 2582 1388 
-Q 2630 1606 2637 1856 
-L 2637 3360 
-L 3558 3360 
-L 3558 1370 
-L 3558 0 
-L 2816 0 
-L 2810 1050 
-L 2694 1050 
-Q 2598 653 2454 400 
-Q 2310 147 2089 28 
-Q 1869 -90 1562 -90 
-z
-M 3638 3072 
-L 2992 3155 
-L 3005 3354 
-Q 3222 3354 3344 3414 
-Q 3466 3475 3517 3580 
-Q 3568 3686 3574 3830 
-Q 3581 3974 3568 4141 
-L 4272 4141 
-Q 4336 3770 4278 3517 
-Q 4221 3264 4064 3149 
-Q 3907 3034 3638 3072 
-z
-" transform="scale(0.015625)"/>
-     <path id="BricolageGrotesque-14ptBold-1edb" d="M 3123 3098 
-L 2483 3174 
-L 2490 3379 
-Q 2771 3379 2902 3478 
-Q 3034 3578 3056 3747 
-Q 3078 3917 3059 4134 
-L 3725 4134 
-Q 3789 3776 3734 3533 
-Q 3680 3290 3526 3178 
-Q 3373 3066 3123 3098 
-z
-M 1946 -90 
-Q 1440 -90 1056 112 
-Q 672 314 454 707 
-Q 237 1101 237 1690 
-Q 237 2278 457 2668 
-Q 678 3059 1065 3254 
-Q 1453 3450 1946 3450 
-Q 2451 3450 2838 3251 
-Q 3226 3053 3446 2659 
-Q 3667 2266 3667 1677 
-Q 3667 1082 3440 688 
-Q 3213 294 2825 102 
-Q 2438 -90 1946 -90 
-z
-M 1978 595 
-Q 2227 595 2396 710 
-Q 2566 826 2652 1059 
-Q 2739 1293 2739 1626 
-Q 2739 1978 2646 2224 
-Q 2554 2470 2374 2601 
-Q 2195 2733 1920 2733 
-Q 1683 2733 1510 2621 
-Q 1338 2509 1248 2275 
-Q 1158 2042 1158 1702 
-Q 1158 1158 1376 876 
-Q 1594 595 1978 595 
-z
-M 2232 3821 
-L 1528 3821 
-L 2008 4902 
-L 2923 4902 
-L 2232 3821 
+M 958 4659 
+L 1515 4659 
+Q 1502 4506 1592 4397 
+Q 1682 4288 1925 4288 
+Q 2155 4288 2235 4397 
+Q 2315 4506 2302 4659 
+L 2866 4659 
+Q 2898 4352 2786 4157 
+Q 2674 3962 2446 3862 
+Q 2219 3763 1906 3763 
+Q 1586 3763 1365 3862 
+Q 1144 3962 1035 4157 
+Q 926 4352 958 4659 
 z
 " transform="scale(0.015625)"/>
      <path id="BricolageGrotesque-14ptBold-6e" d="M 422 0 
@@ -4443,35 +4402,24 @@ Q 1363 1818 1504 1747
 Q 1645 1677 1843 1677 
 z
 " transform="scale(0.015625)"/>
-     <path id="BricolageGrotesque-14ptBold-78" d="M 90 0 
-L 1203 1683 
-L 90 3360 
-L 1152 3360 
-L 1766 2093 
-L 1875 2093 
-L 2490 3360 
-L 3546 3360 
-L 2432 1683 
-L 3558 0 
-L 2502 0 
-L 1875 1274 
-L 1766 1274 
-L 1152 0 
-L 90 0 
+     <path id="BricolageGrotesque-14ptBold-2e" d="M 742 -83 
+Q 442 -83 291 45 
+Q 141 173 141 442 
+Q 141 717 291 845 
+Q 442 973 742 973 
+Q 1050 973 1200 845 
+Q 1350 717 1350 442 
+Q 1350 -83 742 -83 
 z
 " transform="scale(0.015625)"/>
-     <path id="BricolageGrotesque-14ptBold-76" d="M 1190 0 
-L 70 3354 
-L 1088 3354 
-L 1798 730 
-L 1901 730 
-L 2611 3354 
-L 3590 3354 
-L 2464 0 
-L 1190 0 
+     <path id="BricolageGrotesque-14ptBold-6c" d="M 422 0 
+L 422 4576 
+L 1331 4576 
+L 1331 0 
+L 422 0 
 z
 " transform="scale(0.015625)"/>
-     <path id="BricolageGrotesque-14ptBold-e0" d="M 1210 -90 
+     <path id="BricolageGrotesque-14ptBold-1ea7" d="M 1210 -90 
 Q 928 -90 710 22 
 Q 493 134 371 345 
 Q 250 557 250 870 
@@ -4523,52 +4471,89 @@ Q 1139 1158 1139 1005
 Q 1139 806 1267 691 
 Q 1395 576 1600 576 
 z
-M 1626 3814 
-L 934 4896 
-L 1850 4896 
-L 2330 3814 
-L 1626 3814 
+M 858 3680 
+L 858 4371 
+L 1914 4960 
+L 2963 4371 
+L 2963 3680 
+L 1914 4282 
+L 858 3680 
+z
+M 1619 5242 
+L 922 6323 
+L 1843 6323 
+L 2317 5242 
+L 1619 5242 
+z
+" transform="scale(0.015625)"/>
+     <path id="BricolageGrotesque-14ptBold-3b" d="M 42 -845 
+Q 157 -550 205 -294 
+Q 253 -38 262 221 
+Q 272 480 272 787 
+L 1117 787 
+Q 1117 352 1065 41 
+Q 1014 -269 928 -483 
+Q 842 -698 752 -845 
+L 42 -845 
+z
+M 646 2221 
+Q 346 2221 195 2349 
+Q 45 2477 45 2746 
+Q 45 3021 195 3149 
+Q 346 3277 646 3277 
+Q 954 3277 1104 3149 
+Q 1254 3021 1254 2746 
+Q 1254 2221 646 2221 
 z
 " transform="scale(0.015625)"/>
     </defs>
-    <use xlink:href="#BricolageGrotesque-14ptBold-43"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-30" transform="translate(67.999985 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-31" transform="translate(134.499969 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-41" transform="translate(169.09996 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-20" transform="translate(238.899948 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-b7" transform="translate(261.899933 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-20" transform="translate(285.199921 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-58" transform="translate(308.199905 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-75" transform="translate(377.899887 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-20" transform="translate(440.099884 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-68" transform="translate(463.099869 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-1b0" transform="translate(526.19986 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-1edb" transform="translate(591.899857 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-6e" transform="translate(655.79985 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-67" transform="translate(718.899841 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-20" transform="translate(778.999832 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-78" transform="translate(801.999817 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-75" transform="translate(858.899811 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-1ea5" transform="translate(921.099808 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-74" transform="translate(979.599792 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-20" transform="translate(1019.299789 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-6b" transform="translate(1042.299774 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-68" transform="translate(1101.399765 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-1ea9" transform="translate(1164.499756 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-75" transform="translate(1222.999741 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-20" transform="translate(1285.199738 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-76" transform="translate(1308.199722 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-e0" transform="translate(1365.399719 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-20" transform="translate(1423.899704 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-6e" transform="translate(1446.899689 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-68" transform="translate(1509.99968 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-1ead" transform="translate(1573.09967 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-70" transform="translate(1631.599655 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-20" transform="translate(1695.399643 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-6b" transform="translate(1718.399628 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-68" transform="translate(1777.499619 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-1ea9" transform="translate(1840.599609 0)"/>
-    <use xlink:href="#BricolageGrotesque-14ptBold-75" transform="translate(1899.099594 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-58"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-75" transform="translate(69.699982 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-1ea5" transform="translate(131.899979 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-74" transform="translate(190.399963 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-20" transform="translate(230.09996 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-6b" transform="translate(253.099945 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-68" transform="translate(312.199936 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-1ea9" transform="translate(375.299927 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-75" transform="translate(433.799911 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-20" transform="translate(495.999908 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-74" transform="translate(518.999893 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-103" transform="translate(558.69989 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-6e" transform="translate(617.199875 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-67" transform="translate(680.299866 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-20" transform="translate(740.399857 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-31" transform="translate(763.399841 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-33" transform="translate(797.999832 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-2e" transform="translate(858.599823 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-35" transform="translate(881.899811 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-20" transform="translate(942.899796 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-6c" transform="translate(965.89978 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-1ea7" transform="translate(993.299774 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-6e" transform="translate(1051.799759 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-3b" transform="translate(1114.89975 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-20" transform="translate(1136.899734 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-6e" transform="translate(1159.899719 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-68" transform="translate(1222.99971 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-1ead" transform="translate(1286.099701 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-70" transform="translate(1344.599686 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-20" transform="translate(1408.399673 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-6b" transform="translate(1431.399658 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-68" transform="translate(1490.499649 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-1ea9" transform="translate(1553.59964 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-75" transform="translate(1612.099625 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-20" transform="translate(1674.299622 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-74" transform="translate(1697.299606 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-103" transform="translate(1736.999603 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-6e" transform="translate(1795.499588 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-67" transform="translate(1858.599579 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-20" transform="translate(1918.69957 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-39" transform="translate(1941.699554 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-2e" transform="translate(2006.899551 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-35" transform="translate(2030.199539 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-20" transform="translate(2091.199524 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-6c" transform="translate(2114.199509 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-1ea7" transform="translate(2141.599503 0)"/>
+    <use xlink:href="#BricolageGrotesque-14ptBold-6e" transform="translate(2200.099487 0)"/>
    </g>
   </g>
   <g id="text_94">
@@ -5002,154 +4987,6 @@ z
    </g>
   </g>
   <g id="text_95">
-   <!-- Xuất khẩu tăng 13.5 lần; nhập khẩu tăng 9.5 lần -->
-   <g style="fill: #444444" transform="translate(282.527578 87.529687) scale(0.11 -0.11)">
-    <defs>
-     <path id="BricolageGrotesque-14pt-6c" d="M 506 0 
-L 506 4480 
-L 1088 4480 
-L 1088 0 
-L 506 0 
-z
-" transform="scale(0.015625)"/>
-     <path id="BricolageGrotesque-14pt-1ea7" d="M 1267 -83 
-Q 998 -83 780 22 
-Q 563 128 435 336 
-Q 307 544 307 864 
-Q 307 1101 393 1280 
-Q 480 1459 662 1587 
-Q 845 1715 1133 1798 
-Q 1421 1882 1837 1939 
-Q 2074 1971 2224 2003 
-Q 2374 2035 2444 2108 
-Q 2515 2182 2515 2330 
-Q 2515 2573 2348 2739 
-Q 2182 2906 1824 2906 
-Q 1638 2906 1446 2842 
-Q 1254 2778 1110 2627 
-Q 966 2477 928 2208 
-L 390 2387 
-Q 442 2618 560 2803 
-Q 678 2989 864 3120 
-Q 1050 3251 1296 3321 
-Q 1542 3392 1843 3392 
-Q 2259 3392 2537 3251 
-Q 2816 3110 2953 2819 
-Q 3091 2528 3091 2074 
-L 3091 1338 
-Q 3091 1139 3100 905 
-Q 3110 672 3129 438 
-Q 3149 205 3168 0 
-L 2630 0 
-Q 2611 205 2595 409 
-Q 2579 614 2573 819 
-L 2490 819 
-Q 2394 582 2234 377 
-Q 2074 173 1834 45 
-Q 1594 -83 1267 -83 
-z
-M 1440 390 
-Q 1581 390 1725 435 
-Q 1869 480 2013 582 
-Q 2157 685 2288 845 
-Q 2419 1005 2522 1229 
-L 2522 1869 
-L 2688 1837 
-Q 2586 1734 2416 1683 
-Q 2246 1632 2041 1600 
-Q 1837 1568 1632 1533 
-Q 1427 1498 1257 1430 
-Q 1088 1363 985 1241 
-Q 883 1120 883 909 
-Q 883 653 1036 521 
-Q 1190 390 1440 390 
-z
-M 870 3712 
-L 870 4224 
-L 1818 4864 
-L 2758 4224 
-L 2758 3712 
-L 1818 4358 
-L 870 3712 
-z
-M 1645 5242 
-L 1037 6234 
-L 1677 6234 
-L 2131 5242 
-L 1645 5242 
-z
-" transform="scale(0.015625)"/>
-     <path id="BricolageGrotesque-14pt-3b" d="M 14 -877 
-Q 130 -576 178 -339 
-Q 226 -102 235 106 
-Q 245 314 245 518 
-L 802 518 
-Q 802 186 760 -73 
-Q 718 -333 648 -528 
-Q 578 -723 501 -877 
-L 14 -877 
-z
-M 515 2227 
-Q 310 2227 208 2316 
-Q 106 2406 106 2605 
-Q 106 2797 208 2886 
-Q 310 2976 515 2976 
-Q 726 2976 832 2886 
-Q 938 2797 938 2598 
-Q 938 2227 515 2227 
-z
-" transform="scale(0.015625)"/>
-    </defs>
-    <use xlink:href="#BricolageGrotesque-14pt-58"/>
-    <use xlink:href="#BricolageGrotesque-14pt-75" transform="translate(62.999985 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-1ea5" transform="translate(121.699982 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-74" transform="translate(177.399979 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-20" transform="translate(214.499969 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-6b" transform="translate(239.799957 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-68" transform="translate(294.399948 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-1ea9" transform="translate(353.999939 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-75" transform="translate(409.699936 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-20" transform="translate(468.399933 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-74" transform="translate(493.699921 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-103" transform="translate(530.799911 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-6e" transform="translate(586.499908 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-67" transform="translate(646.099899 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-20" transform="translate(704.299896 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-31" transform="translate(729.599884 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-33" transform="translate(760.199875 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-2e" transform="translate(819.19986 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-35" transform="translate(836.899857 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-20" transform="translate(896.29985 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-6c" transform="translate(921.599838 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-1ea7" transform="translate(946.399826 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-6e" transform="translate(1002.099823 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-3b" transform="translate(1061.699814 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-20" transform="translate(1078.799805 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-6e" transform="translate(1104.099792 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-68" transform="translate(1163.699783 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-1ead" transform="translate(1223.299774 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-70" transform="translate(1278.999771 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-20" transform="translate(1339.799759 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-6b" transform="translate(1365.099747 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-68" transform="translate(1419.699738 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-1ea9" transform="translate(1479.299728 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-75" transform="translate(1534.999725 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-20" transform="translate(1593.699722 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-74" transform="translate(1618.99971 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-103" transform="translate(1656.099701 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-6e" transform="translate(1711.799698 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-67" transform="translate(1771.399689 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-20" transform="translate(1829.599686 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-39" transform="translate(1854.899673 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-2e" transform="translate(1918.399658 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-35" transform="translate(1936.099655 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-20" transform="translate(1995.499649 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-6c" transform="translate(2020.799637 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-1ea7" transform="translate(2045.599625 0)"/>
-    <use xlink:href="#BricolageGrotesque-14pt-6e" transform="translate(2101.299622 0)"/>
-   </g>
-  </g>
-  <g id="text_96">
    <!-- Bảng giá trị (tỷ USD) · 2005–2014 -->
    <g style="fill: #555555" transform="translate(47.133125 403.839844) scale(0.09 -0.09)">
     <defs>
@@ -5423,7 +5260,7 @@ z
     <use xlink:href="#BricolageGrotesque-14pt-34" transform="translate(1457.199722 0)"/>
    </g>
   </g>
-  <g id="text_97">
+  <g id="text_96">
    <!-- Bảng giá trị (tỷ USD) · 2015–2024 -->
    <g style="fill: #555555" transform="translate(47.133125 497.799844) scale(0.09 -0.09)">
     <use xlink:href="#BricolageGrotesque-14pt-42"/>
@@ -5461,7 +5298,7 @@ z
     <use xlink:href="#BricolageGrotesque-14pt-34" transform="translate(1449.399719 0)"/>
    </g>
   </g>
-  <g id="text_98">
+  <g id="text_97">
    <!-- Nhãn trên đường: các mốc năm trên trục X · Bảng: đủ từng năm, làm tròn 1 chữ số -->
    <g style="fill: #555555" transform="translate(232.246953 601.479844) scale(0.09 -0.09)">
     <defs>
@@ -5907,6 +5744,13 @@ Q 570 -723 493 -877
 L 6 -877 
 z
 " transform="scale(0.015625)"/>
+     <path id="BricolageGrotesque-14pt-6c" d="M 506 0 
+L 506 4480 
+L 1088 4480 
+L 1088 0 
+L 506 0 
+z
+" transform="scale(0.015625)"/>
      <path id="BricolageGrotesque-14pt-e0" d="M 1267 -83 
 Q 998 -83 780 22 
 Q 563 128 435 336 
@@ -6182,7 +6026,7 @@ z
     <use xlink:href="#BricolageGrotesque-14pt-1ed1" transform="translate(3698.299316 0)"/>
    </g>
   </g>
-  <g id="text_99">
+  <g id="text_98">
    <!-- Nguồn: CEPII BACI HS2002 V202601 · trade_year.csv · USD danh nghĩa -->
    <g style="fill: #555555" transform="translate(254.675938 620.919844) scale(0.09 -0.09)">
     <defs>
@@ -6653,7 +6497,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p90e35bcbf3">
+  <clipPath id="p42c077b891">
    <rect x="47.133125" y="131.679844" width="751.68" height="207.36"/>
   </clipPath>
  </defs>
