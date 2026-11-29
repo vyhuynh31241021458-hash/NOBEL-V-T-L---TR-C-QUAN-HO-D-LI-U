@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>T33 · Hoạt ảnh thứ hạng đối tác xuất khẩu</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#242526;font:16px system-ui,sans-serif}
+main{max-width:1050px;margin:auto;padding:30px 24px}h1{font-size:clamp(22px,3vw,31px);margin:0 0 8px}
+p{margin:0 0 16px;color:#52565a}.controls{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:18px 0}
+button{font:inherit;border:1px solid #777;border-radius:5px;color:inherit;background:#fff;padding:6px 12px;cursor:pointer}
+input{width:min(360px,55vw)}output{font-weight:bold;font-size:1.3rem}svg{display:block;width:100%;height:auto}
+.partner{transition:transform .48s ease}.bar{transition:width .48s ease}
+@media(prefers-reduced-motion:reduce){.partner,.bar{transition:none}}
+</style>
+<main>
+<h1>Trung Quốc lên hạng 2 xuất khẩu trong nhóm 5 đối tác</h1>
+<p>Xuất khẩu Việt Nam · 2005–2024 · Thứ hạng trong nhóm 5 đối tác có tổng kim ngạch lớn nhất cả kỳ</p>
+<div class="controls">
+<button id="play" type="button">Phát</button><button id="pause" type="button">Tạm dừng</button>
+<label for="year">Chọn năm</label><input id="year" type="range" min="2005" max="2024" value="2005">
+<output id="stamp" for="year" aria-live="polite">2005</output>
+</div>
+<svg id="chart" viewBox="0 0 1000 415" role="img" aria-label="Kim ngạch xuất khẩu, tỷ USD."></svg>
+<p>Nguồn · CEPII BACI HS2002 V202601 · partner_year.csv · USD danh nghĩa.</p>
+</main>
+<script id="data" type="application/json">{"partners": {"USA": {"name": "Hoa Kỳ", "color": "#E69F00"}, "CHN": {"name": "Trung Quốc", "color": "#0072B2"}, "JPN": {"name": "Nhật Bản", "color": "#CC79A7"}, "KOR": {"name": "Hàn Quốc", "color": "#009E73"}, "DEU": {"name": "Đức", "color": "#BDBDBD"}}, "frames": [{"year": 2005, "rows": [{"code": "USA", "rank": 1, "value": 7.19661165}, {"code": "JPN", "rank": 2, "value": 4.771225787}, {"code": "CHN", "rank": 3, "value": 2.794284772}, {"code": "DEU", "rank": 4, "value": 1.777796143}, {"code": "KOR", "rank": 5, "value": 0.819657751}]}, {"year": 2006, "rows": [{"code": "USA", "rank": 1, "value": 9.392122801}, {"code": "JPN", "rank": 2, "value": 5.46577721}, {"code": "CHN", "rank": 3, "value": 2.647972647}, {"code": "DEU", "rank": 4, "value": 2.17867446}, {"code": "KOR", "rank": 5, "value": 1.001747289}]}, {"year": 2007, "rows": [{"code": "USA", "rank": 1, "value": 11.828893808}, {"code": "JPN", "rank": 2, "value": 6.537337368}, {"code": "CHN", "rank": 3, "value": 3.453051049}, {"code": "DEU", "rank": 4, "value": 2.892653521}, {"code": "KOR", "rank": 5, "value": 1.454204301}]}, {"year": 2008, "rows": [{"code": "USA", "rank": 1, "value": 14.055771566}, {"code": "JPN", "rank": 2, "value": 9.261572391}, {"code": "CHN", "rank": 3, "value": 4.604865292}, {"code": "DEU", "rank": 4, "value": 3.507883077}, {"code": "KOR", "rank": 5, "value": 2.119145627}]}, {"year": 2009, "rows": [{"code": "USA", "rank": 1, "value": 13.19445818}, {"code": "JPN", "rank": 2, "value": 7.161713408}, {"code": "CHN", "rank": 3, "value": 4.914063644}, {"code": "DEU", "rank": 4, "value": 2.999344192}, {"code": "KOR", "rank": 5, "value": 2.382724721}]}, {"year": 2010, "rows": [{"code": "USA", "rank": 1, "value": 16.134219116}, {"code": "JPN", "rank": 2, "value": 8.480751611}, {"code": "CHN", "rank": 3, "value": 7.175100844}, {"code": "DEU", "rank": 4, "value": 3.892272601}, {"code": "KOR", "rank": 5, "value": 3.297991115}]}, {"year": 2011, "rows": [{"code": "USA", "rank": 1, "value": 18.744656119}, {"code": "JPN", "rank": 2, "value": 11.374297663}, {"code": "CHN", "rank": 3, "value": 10.941968054}, {"code": "DEU", "rank": 4, "value": 5.484328431}, {"code": "KOR", "rank": 5, "value": 5.032704144}]}, {"year": 2012, "rows": [{"code": "USA", "rank": 1, "value": 21.654621706}, {"code": "JPN", "rank": 2, "value": 14.874094252}, {"code": "CHN", "rank": 3, "value": 14.803977792}, {"code": "DEU", "rank": 4, "value": 6.390202968}, {"code": "KOR", "rank": 5, "value": 6.037351162}]}, {"year": 2013, "rows": [{"code": "USA", "rank": 1, "value": 25.947745436}, {"code": "CHN", "rank": 2, "value": 16.32508933}, {"code": "JPN", "rank": 3, "value": 14.308867981}, {"code": "KOR", "rank": 4, "value": 7.16803102}, {"code": "DEU", "rank": 5, "value": 7.095936385}]}, {"year": 2014, "rows": [{"code": "USA", "rank": 1, "value": 31.894629582}, {"code": "CHN", "rank": 2, "value": 19.111660145}, {"code": "JPN", "rank": 3, "value": 15.531653937}, {"code": "KOR", "rank": 4, "value": 8.018532965}, {"code": "DEU", "rank": 5, "value": 7.70206498}]}, {"year": 2015, "rows": [{"code": "USA", "rank": 1, "value": 39.320566538}, {"code": "CHN", "rank": 2, "value": 20.808715126}, {"code": "JPN", "rank": 3, "value": 15.257340824}, {"code": "KOR", "rank": 4, "value": 9.652042636}, {"code": "DEU", "rank": 5, "value": 8.781390922}]}, {"year": 2016, "rows": [{"code": "USA", "rank": 1, "value": 42.798075011}, {"code": "CHN", "rank": 2, "value": 26.766194395}, {"code": "JPN", "rank": 3, "value": 16.154507361}, {"code": "KOR", "rank": 4, "value": 12.194996596}, {"code": "DEU", "rank": 5, "value": 9.517889076}]}, {"year": 2017, "rows": [{"code": "USA", "rank": 1, "value": 47.819031896}, {"code": "CHN", "rank": 2, "value": 37.911911192}, {"code": "JPN", "rank": 3, "value": 18.408028498}, {"code": "KOR", "rank": 4, "value": 15.71791428}, {"code": "DEU", "rank": 5, "value": 10.606992634}]}, {"year": 2018, "rows": [{"code": "USA", "rank": 1, "value": 49.925005003}, {"code": "CHN", "rank": 2, "value": 47.495182776}, {"code": "JPN", "rank": 3, "value": 20.933239688}, {"code": "KOR", "rank": 4, "value": 19.404295952}, {"code": "DEU", "rank": 5, "value": 11.017935612}]}, {"year": 2019, "rows": [{"code": "USA", "rank": 1, "value": 67.293434141}, {"code": "CHN", "rank": 2, "value": 52.597316396}, {"code": "JPN", "rank": 3, "value": 22.300302389}, {"code": "KOR", "rank": 4, "value": 21.15384309}, {"code": "DEU", "rank": 5, "value": 10.346852954}]}, {"year": 2020, "rows": [{"code": "USA", "rank": 1, "value": 80.08820532}, {"code": "CHN", "rank": 2, "value": 66.011444415}, {"code": "JPN", "rank": 3, "value": 21.663845197}, {"code": "KOR", "rank": 4, "value": 20.541388342}, {"code": "DEU", "rank": 5, "value": 11.160120606}]}, {"year": 2021, "rows": [{"code": "USA", "rank": 1, "value": 103.059546628}, {"code": "CHN", "rank": 2, "value": 75.722474697}, {"code": "KOR", "rank": 3, "value": 23.921115693}, {"code": "JPN", "rank": 4, "value": 22.726335486}, {"code": "DEU", "rank": 5, "value": 11.92290704}]}, {"year": 2022, "rows": [{"code": "USA", "rank": 1, "value": 128.775086426}, {"code": "CHN", "rank": 2, "value": 74.738299947}, {"code": "KOR", "rank": 3, "value": 26.630972177}, {"code": "JPN", "rank": 4, "value": 26.174444938}, {"code": "DEU", "rank": 5, "value": 14.862273334}]}, {"year": 2023, "rows": [{"code": "USA", "rank": 1, "value": 113.88097913}, {"code": "CHN", "rank": 2, "value": 72.067853005}, {"code": "KOR", "rank": 3, "value": 25.877815312}, {"code": "JPN", "rank": 4, "value": 25.186874068}, {"code": "DEU", "rank": 5, "value": 13.800701033}]}, {"year": 2024, "rows": [{"code": "USA", "rank": 1, "value": 140.489324345}, {"code": "CHN", "rank": 2, "value": 94.03277979}, {"code": "KOR", "rank": 3, "value": 28.443529612}, {"code": "JPN", "rank": 4, "value": 26.477206241}, {"code": "DEU", "rank": 5, "value": 15.448446525}]}], "axisMax": 150}</script>
+<script>
+"use strict";
+const {partners, frames, axisMax} = JSON.parse(document.getElementById("data").textContent);
+const svg = document.getElementById("chart"), slider = document.getElementById("year");
+const stamp = document.getElementById("stamp");
+const origin = 183, chartWidth = 710;
+const ns = "http://www.w3.org/2000/svg";
+const byCode = new Map();
+const format = new Intl.NumberFormat("en-US", {minimumFractionDigits:1,maximumFractionDigits:1});
+const make = (parent, tag, attrs, label) => {
+  const el = document.createElementNS(ns, tag);
+  for (const [key, value] of Object.entries(attrs)) el.setAttribute(key,value);
+  if (label !== undefined) el.textContent=label;
+  parent.append(el);
+  return el;
+};
+for (let i=0;i<=5;i++) {
+  const x=origin + chartWidth*i/5;
+  make(svg,"line",{x1:x,x2:x,y1:21,y2:363,stroke:"#e4e4e4"});
+  make(svg,"text",{x,y:383,"text-anchor":"middle"},String(axisMax*i/5));
+}
+make(svg,"text",{x:origin+chartWidth/2,y:412,"text-anchor":"middle"},"Kim ngạch xuất khẩu (tỷ USD) · thang cố định");
+for (const [code, partner] of Object.entries(partners)) {
+  const group=make(svg,"g",{class:"partner","data-partner":code});
+  const label=make(group,"text",{x:0,y:23});
+  const bar=make(group,"rect",{class:"bar",x:origin,y:0,width:0,height:34,fill:partner.color});
+  const value=make(group,"text",{x:origin,y:23});
+  byCode.set(code,{group,label,bar,value});
+}
+let timer;
+function pause() { clearInterval(timer); timer=undefined; }
+function render(index) {
+  const frame=frames[index];
+  slider.value=frame.year; stamp.textContent=frame.year;
+  stamp.value=String(frame.year);
+  svg.setAttribute("aria-label",frame.year+": "+frame.rows.map(r=>r.rank+" "+partners[r.code].name+
+    " "+format.format(r.value)+" tỷ USD").join(", "));
+  for (const row of frame.rows) {
+    const {group,label,bar,value}=byCode.get(row.code), width=chartWidth*row.value/axisMax;
+    group.style.transform="translateY("+String(32+(row.rank-1)*67)+"px)";
+    group.dataset.rank=row.rank;
+    label.textContent=row.rank+". "+partners[row.code].name;
+    bar.setAttribute("width",width);
+    value.setAttribute("x",origin+width+9);
+    value.textContent=format.format(row.value);
+  }
+}
+slider.addEventListener("input",()=>{pause();render(Number(slider.value)-frames[0].year);});
+document.getElementById("pause").addEventListener("click",pause);
+document.getElementById("play").addEventListener("click",()=>{
+  if (timer!==undefined) return;
+  let index=Number(slider.value)-frames[0].year;
+  if (index===frames.length-1) {index=0;render(index);}
+  timer=setInterval(()=>{
+    render(++index);
+    if (index===frames.length-1) pause();
+  },800);
+});
+render(0);
+</script>
+</html>
