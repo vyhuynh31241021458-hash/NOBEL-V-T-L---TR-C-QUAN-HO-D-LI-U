@@ -1,8 +1,8 @@
-# T32 – Đánh giá và đề xuất ba cặp sản phẩm–thị trường (bản sửa theo T07)
+# T32 – Đánh giá và đề xuất ba cặp sản phẩm–thị trường
 
 ## 1. Quyết định và phạm vi
 
-VietTrade Insight Unit cần ba tổ hợp chương HS × thị trường để ưu tiên nghiên cứu cho xúc tiến xuất khẩu. Áp dụng T07 chính thức (docs/appendix/t07_question_tree.md), thay thế mô hình 4 tiêu chí 40/30/20/10 trước đây. Dữ liệu BACI HS2002, USD danh nghĩa; khảo sát HS2022. Không sử dụng dữ liệu nhập khẩu như doanh số tại thị trường đích.
+VietTrade Insight Unit cần ba tổ hợp chương HS × thị trường để ưu tiên nghiên cứu cho xúc tiến xuất khẩu. Phương pháp đánh giá tuân theo cây câu hỏi và bộ tiêu chí thống nhất tại T07 (`docs/appendix/t07_question_tree.md`). Dữ liệu BACI HS2002, USD danh nghĩa; khảo sát HS2022. Không sử dụng dữ liệu nhập khẩu như doanh số tại thị trường đích.
 
 ## 2. Sàng lọc và phương pháp
 
@@ -22,7 +22,7 @@ VietTrade Insight Unit cần ba tổ hợp chương HS × thị trường để 
 
 ## 3. Kết quả
 
-160 ứng viên đủ điều kiện chấm, thêm 1 dòng HS39–Ba Lan để truy vết phiên bản cũ (không xếp hạng). Chọn tổ hợp ba cặp có tổng điểm cao nhất trong Top 10, không trùng HS2 và không trùng ISO3; nếu hòa, ưu tiên thứ tự xếp hạng đã sắp theo điểm, kim ngạch, HS, ISO3. Không tự mở rộng Top 10 nếu không tìm được tổ hợp khả thi.
+Có 160 ứng viên đủ điều kiện chấm điểm. Bảng kiểm tra ứng viên ghi thêm trường hợp HS39–Ba Lan không đạt ngưỡng sàng lọc (không xếp hạng). Chọn tổ hợp ba cặp có tổng điểm cao nhất trong Top 10, không trùng HS2 và không trùng ISO3; nếu hòa, ưu tiên thứ tự xếp hạng đã sắp theo điểm, kim ngạch, HS, ISO3. Không tự mở rộng Top 10 nếu không tìm được tổ hợp khả thi.
 
 ### Top 10 cơ sở
 
@@ -49,9 +49,9 @@ VietTrade Insight Unit cần ba tổ hợp chương HS × thị trường để 
 
 HS84–Hàn Quốc đứng đầu và có quy mô cao; tỷ trọng thị trường tương đối thấp, mô phỏng HHI giảm, nhưng bằng chứng kệ chỉ có 2 mẫu OK. HS61–Nhật Bản và HS62–Trung Quốc có tỷ lệ NK/XK thấp và tỷ lệ hàng Việt trên kệ cao hơn; đồng thời thỏa ràng buộc đa dạng chương và thị trường. Trung Quốc là đối tác lớn chung của Việt Nam: lựa chọn HS62–CHN chỉ giảm tập trung trong chương 62 theo mô phỏng, không chứng minh giảm phụ thuộc Trung Quốc ở cấp quốc gia. Cần rà lại định hướng này trước xúc tiến.
 
-### HS39–Ba Lan
+### Kiểm tra trường hợp không đạt ngưỡng: HS39–Ba Lan
 
-XK cặp năm 2024 = 208.126031 triệu USD, dưới 500 triệu USD, không thuộc gợi ý T08. Loại ngay vòng sàng lọc, không có điểm tổng/hạng chính thức. XK cả chương 39 khoảng 10.12 tỷ USD, NK 19.68 tỷ USD, tỷ lệ NK/XK khoảng 194.45%. Điều này làm yếu chỉ báo thế mạnh thực chất, nhưng không chứng minh tỷ lệ nguyên liệu nhập khẩu. Không cần đặt một điều kiện loại nhập siêu mới trái T07.
+XK cặp năm 2024 = 208.126031 triệu USD, dưới 500 triệu USD, không thuộc gợi ý T08. Loại ngay vòng sàng lọc, không có điểm tổng/hạng chính thức. XK cả chương 39 khoảng 10.12 tỷ USD, NK 19.68 tỷ USD, tỷ lệ NK/XK khoảng 194.45%. Điều này làm yếu chỉ báo thế mạnh thực chất, nhưng không chứng minh tỷ lệ nguyên liệu nhập khẩu. Tỷ lệ NK/XK được sử dụng trong tiêu chí 5, không phải một điều kiện loại trừ độc lập.
 
 ## 4. Độ nhạy
 
@@ -64,3 +64,7 @@ XK cặp năm 2024 = 208.126031 triệu USD, dưới 500 triệu USD, không thu
 - CAGR dựa hai đầu mút, không phản ánh biến động nội kỳ; HHI mô phỏng không đo nhu cầu hoặc rủi ro địa chính trị.
 - Thiếu dữ liệu thuế, chuẩn kỹ thuật, truy xuất, chi phí logistics, biên lợi nhuận, tỷ trọng chế biến sâu, thị phần so với đối thủ và đầu vào thực tế. Cần kiểm tra từng mặt hàng HS6, từng thị trường, rồi áp dụng điều kiện loại rào cản và xếp hạng lại.
 - Kết luận: ba cặp cần ưu tiên nghiên cứu thêm, không khẳng định nên đầu tư.
+
+## 6. Tái lập
+
+Mở notebooks/story/T32_scoring.ipynb, Run All. Ba CSV được ghi vào outputs/story/scoring. candidate_scores lưu cả chỉ số gốc, điểm thành phần, trạng thái rào cản, lý do đủ/không đủ điều kiện; selected_pairs lưu 3 cặp và số lần chọn; sensitivity lưu từng ứng viên mỗi kịch bản và trọng số. Điểm CSV trên thang 0–1; tỷ lệ gốc dạng 0–1. Các chỉ số HHI sử dụng trong phân tích được tính từ dữ liệu đối tác hợp lệ, nhất quán với quy tắc của C05 và T30.
