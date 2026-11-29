@@ -1,0 +1,7 @@
+version,question_id,n,correct_n,accuracy_pct,incomplete,exact_time_n,median_exact_seconds,median_lower_seconds,median_upper_seconds
+2D,Q1,5.0,5.0,100.0,0.0,5.0,3.0,3.0,3.0
+2D,Q2,5.0,3.0,60.0,0.0,5.0,20.0,20.0,20.0
+2D,Q3,5.0,3.0,60.0,0.0,5.0,20.0,20.0,20.0
+3D,Q1,5.0,5.0,100.0,0.0,5.0,10.0,10.0,10.0
+3D,Q2,5.0,4.0,80.0,0.0,5.0,45.0,45.0,45.0
+3D,Q3,5.0,1.0,20.0,1.0,3.0,13.0,32.0,32.0

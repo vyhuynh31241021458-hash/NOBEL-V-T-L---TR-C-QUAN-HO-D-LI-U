@@ -1,0 +1,31 @@
+﻿participant_id,version,session_order,question_id,answer_raw,original_grade,original_view_count,time_raw,time_seconds,time_lower_seconds,time_upper_seconds,time_lower_exclusive,completed,correct,grading_note,notes_raw,source_row
+P01,2D,1,Q1,Trung Quốc,Đúng,1.0,3s,3.0,3.0,3.0,False,True,True,Khớp đáp án T25,,2
+P01,2D,1,Q2,Việt Nam sang Hoa Kỳ,Đúng,1.0,23s,23.0,23.0,23.0,False,True,True,Khớp đáp án T25,,3
+P01,2D,1,Q3,Việt Nam lớn hơn,Đúng,1.0,25s,25.0,25.0,25.0,False,True,True,Khớp đáp án T25,Khó tìm nước Thái Lan,4
+P01,3D,2,Q1,Trung Quốc,Đúng,1.0,3s,3.0,3.0,3.0,False,True,True,Khớp đáp án T25,,5
+P01,3D,2,Q2,Việt Nam sang Hoa Kỳ,Đúng,1.0,45s,45.0,45.0,45.0,False,True,True,Khớp đáp án T25,"mất thời gian trong việc quay, ko thuộc màu của việt nam",6
+P01,3D,2,Q3,Không có,,1.0,Hơn 1 phút,,60.0,120.0,True,False,False,Không hoàn thành,"Bấm vô không được, khó thao tác, tìm kiếm Hoa Kỳ khá lâu, do hai bên hơi xa nên không thể coi được",7
+P02,3D,1,Q1,Trung Quốc,Đúng,1.0,17s,17.0,17.0,17.0,False,True,True,Khớp đáp án T25,,8
+P02,3D,1,Q2,Hoa Kỳ sang Việt Nam,Sai,2.0,62s,62.0,62.0,62.0,False,True,False,Không khớp đáp án T25,Chưa hiểu cách so sánh,9
+P02,3D,1,Q3,Việt Nam lớn hơn,Đúng,1.0,32s,32.0,32.0,32.0,False,True,True,Khớp đáp án T25,Khi di chuyển chuột thì chưa xem được số liệu đồng nhất sau đó di chuột lại thì thấy số liệu và trả lời,10
+P02,2D,2,Q1,Trung Quốc,Đúng,1.0,15s,15.0,15.0,15.0,False,True,True,Khớp đáp án T25,,11
+P02,2D,2,Q2,Việt Nam sang Hoa Kỳ,Đúng,1.0,38s,38.0,38.0,38.0,False,True,True,Khớp đáp án T25,Ban đầu mất thời gian trong việc dóng hàng,12
+P02,2D,2,Q3,Việt Nam lớn hơn,Đúng,1.0,25s,25.0,25.0,25.0,False,True,True,Khớp đáp án T25,,13
+P03,2D,1,Q1,Trung Quốc,Đúng,1.0,3s,3.0,3.0,3.0,False,True,True,Khớp đáp án T25,,14
+P03,2D,1,Q2,Hoa Kỳ sang Việt Nam,Sai,1.0,20s,20.0,20.0,20.0,False,True,False,Không khớp đáp án T25,,15
+P03,2D,1,Q3,Việt Nam lớn hơn,Đúng,1.0,20s,20.0,20.0,20.0,False,True,True,Khớp đáp án T25,Dễ so hàng,16
+P03,3D,2,Q1,Trung Quốc,Đúng,1.0,40s,40.0,40.0,40.0,False,True,True,Khớp đáp án T25,Mất thời gian làm quen,17
+P03,3D,2,Q2,Việt Nam sang Hoa Kỳ,Đúng,1.0,45s,45.0,45.0,45.0,False,True,True,Khớp đáp án T25,mất thời gian trong việc quay,18
+P03,3D,2,Q3,Thái Lan,sai,1.0,Hơn 1 phút,,60.0,120.0,True,True,False,Không khớp đáp án T25,"Các đường bị chồng lên nhau không phân biệt được nào của Việt Nam nào của Thái lan, rối mắt , thao tác nhiều",19
+P04,2D,1,Q1,Trung Quốc,Đúng,1.0,1s,1.0,1.0,1.0,False,True,True,Khớp đáp án T25,Dễ nhìn do màu đậm và tên cột rõ,20
+P04,2D,1,Q2,Hoa kỳ sang Việt Nam,Sai,1.0,"5,1s",5.1,5.1,5.1,False,True,False,Không khớp đáp án T25,Nhìn nhầm cột,21
+P04,2D,1,Q3,Thái Lan,Đúng,1.0,3s,3.0,3.0,3.0,False,True,False,Không khớp đáp án T25,Dễ hiểu,22
+P04,3D,2,Q1,Trung Quốc,Đúng,1.0,"3,7s",3.7,3.7,3.7,False,True,True,Khớp đáp án T25,"Khó nhìn, không hiểu",23
+P04,3D,2,Q2,Việt Nam sang Hoa Kỳ,Đúng,1.0,5s,5.0,5.0,5.0,False,True,True,Khớp đáp án T25,Di chuyển lâu ,24
+P04,3D,2,Q3,Thái Lan,Đúng,,11s,11.0,11.0,11.0,False,True,False,Không khớp đáp án T25,Di chuyển lâu ,25
+P05,2D,1,Q1,Trung Quốc,Đúng,1.0,"5,2s",5.2,5.2,5.2,False,True,True,Khớp đáp án T25,Nhiều nước nên đưa mắt kiếm hơi lâu,26
+P05,2D,1,Q2,Việt Nam sang Hoa Kỳ,Đúng,1.0,2s,2.0,2.0,2.0,False,True,True,Khớp đáp án T25,,27
+P05,2D,1,Q3,Thái Lan,Đúng,1.0,3s,3.0,3.0,3.0,False,True,False,Không khớp đáp án T25,,28
+P05,3D,2,Q1,Trung Quốc,Đúng,1.0,10s,10.0,10.0,10.0,False,True,True,Khớp đáp án T25,Khó hiểu,29
+P05,3D,2,Q2,Việt Nam sang Hoa Kỳ,Đúng,1.0,20s,20.0,20.0,20.0,False,True,True,Khớp đáp án T25,Thao tác lâu,30
+P05,3D,2,Q3,Thái Lan,Đúng,1.0,13s,13.0,13.0,13.0,False,True,False,Không khớp đáp án T25,,31
