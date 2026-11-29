@@ -64,7 +64,3 @@ XK cặp năm 2024 = 208.126031 triệu USD, dưới 500 triệu USD, không thu
 - CAGR dựa hai đầu mút, không phản ánh biến động nội kỳ; HHI mô phỏng không đo nhu cầu hoặc rủi ro địa chính trị.
 - Thiếu dữ liệu thuế, chuẩn kỹ thuật, truy xuất, chi phí logistics, biên lợi nhuận, tỷ trọng chế biến sâu, thị phần so với đối thủ và đầu vào thực tế. Cần kiểm tra từng mặt hàng HS6, từng thị trường, rồi áp dụng điều kiện loại rào cản và xếp hạng lại.
 - Kết luận: ba cặp cần ưu tiên nghiên cứu thêm, không khẳng định nên đầu tư.
-
-## 6. Tái lập
-
-Mở notebooks/story/T32_scoring.ipynb, Run All. Ba CSV được ghi vào outputs/story/scoring. candidate_scores lưu cả chỉ số gốc, điểm thành phần, trạng thái rào cản, lý do đủ/không đủ điều kiện; selected_pairs lưu 3 cặp và số lần chọn; sensitivity lưu từng ứng viên mỗi kịch bản và trọng số. Điểm CSV trên thang 0–1; tỷ lệ gốc dạng 0–1. T07 được bổ sung nguyên văn từ tài liệu nhóm cung cấp, không sửa các số liệu giả thuyết cũ của T07; các số liệu HHI cũ trong T07 cần rà riêng theo C05 đã kiểm chứng.
