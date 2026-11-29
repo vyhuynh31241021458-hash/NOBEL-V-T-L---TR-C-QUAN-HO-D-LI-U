@@ -1,4 +1,4 @@
-# T16 – Dựng lại bằng Excel: ghi chú cho T17
+﻿# T16 – Dựng lại bằng Excel: ghi chú cho T17
 
 **Công cụ:** Microsoft Excel 
 **Dữ liệu:** 7 CSV từ T15 nhập vào các sheet cùng tên; chữ xanh = dữ liệu nhập, xanh lá = liên kết sheet, đen = công thức.
@@ -24,4 +24,4 @@
 - Nhãn đầu/cuối đường phải gắn từng điểm một (C01A, C05A); nhãn phần HS dưới 8.5% chỉ ẩn được bằng định dạng có điều kiện, bản chụp LibreOffice vẫn hiện các nhãn nhỏ.
 - Cột chồng không có họa tiết nét chéo như House Style; phân biệt bằng màu và thứ tự.
 - Nhãn trục năm hiển thị dày hơn bản Python (xem trên Excel thật có thể khác bản chụp).
-- Bản chụp được xuất qua LibreOffice, chưa xem trên Excel thật.
+- Bản chụp hiện tại được xuất từ Microsoft Excel sau khi cập nhật tiêu đề của năm biểu đồ.
