@@ -5,3 +5,4 @@ ipykernel==7.4.0
 nbconvert==7.17.2
 colorspacious==1.1.2
 scikit-learn==1.8.0
+plotly==7.2.0

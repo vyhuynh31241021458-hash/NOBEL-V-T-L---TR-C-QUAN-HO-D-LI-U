@@ -1,0 +1,4 @@
+﻿ma,cau_hoi,dap_an,so_lieu,cach_cham
+Q1,Quốc gia hoặc vùng lãnh thổ nào xuất khẩu hàng hóa sang Việt Nam nhiều nhất trong mạng lưới?,Trung Quốc,158.77 tỷ USD (thứ hai: Hàn Quốc 58.32),Đúng nếu nêu đúng tên quốc gia
+Q2,Dòng nào lớn hơn: Việt Nam xuất khẩu sang Hoa Kỳ hay Hoa Kỳ xuất khẩu sang Việt Nam?,Việt Nam → Hoa Kỳ,VN→US 140.49 tỷ USD; US→VN 12.57 tỷ USD,Đúng nếu nêu đúng chiều
+Q3,"Giữa Việt Nam và Thái Lan, bên nào có tỷ trọng xuất khẩu sang Hoa Kỳ cao hơn, tính trên tổng xuất khẩu của mỗi bên tới các quốc gia trong mạng lưới?",Việt Nam,Việt Nam 29.75%; Thái Lan 20.57%,Đúng nếu nêu đúng bên
