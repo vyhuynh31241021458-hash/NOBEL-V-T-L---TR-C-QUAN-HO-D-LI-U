@@ -11,7 +11,7 @@ from matplotlib.colors import to_rgb
 from matplotlib.ticker import FuncFormatter
 
 from notebooks.house_style.house_style import DIVERGING_CMAP, apply_style, diverging_norm, format_number, sequential_norm
-from notebooks.house_style.house_style import CVD_TYPES, grayscale, simulate_cvd
+from notebooks.house_style.house_style import COUNTRY_COLORS, CVD_TYPES, grayscale, simulate_cvd
 from notebooks.house_style.house_style import MISSING_COLOR, MISSING_LABEL, color_for_value, ordered_present
 from notebooks.house_style.house_style import highlight_colors
 from notebooks.house_style.house_style import HS_COLORS, HS_LABELS, HS_ORDER
@@ -29,6 +29,10 @@ MODES = dict(zip(
 EXPORTS = dict(zip(PARTNER_ORDER, (94.0, 140.5, 28.4, 26.5, 15.0, 185.7)))
 SECTIONS = {"II": 19.7, "XI": 49.8, "XII": 34.0, "XV": None, "XVI": 277.4, "XX": 26.4}
 BALANCE = {"CHN": -64.7, "USA": 127.9, "KOR": -29.9, "JPN": 10.6, "THA": 0}
+IDENTITY_AND_FLOWS = [
+    ("Việt Nam", COUNTRY_COLORS["VNM"]),
+    *((TRADE_FLOW_LABELS[key], TRADE_FLOW_COLORS[key]) for key in TRADE_FLOW_ORDER),
+]
 
 
 def transform(colors, mode):
@@ -63,13 +67,12 @@ def save_palette(folder, name, mode):
     fig, axes = plt.subplots(5, figsize=(13, 9), layout="constrained",
                              gridspec_kw={"height_ratios": [1.2, 4, 1, 0.5, 0.5]})
     fig.suptitle("Bảng màu P03")
-    for ax, title in zip(axes, ("Đối tác", "HS Section · HS2002", "Chiều thương mại và dữ liệu thiếu",
+    for ax, title in zip(axes, ("Đối tác", "HS Section · HS2002", "Việt Nam, chiều thương mại và dữ liệu thiếu",
                                 "Tuần tự · Blues", "Phân kỳ · RdBu")):
         ax.set_title(title, fontsize=12)
     swatches(axes[0], [(PARTNER_LABELS[key], PARTNER_COLORS[key]) for key in PARTNER_ORDER], mode, 4)
     swatches(axes[1], [(HS_LABELS[key], HS_COLORS[key]) for key in HS_ORDER], mode, 4)
-    flows = [(TRADE_FLOW_LABELS[key], TRADE_FLOW_COLORS[key]) for key in TRADE_FLOW_ORDER]
-    swatches(axes[2], [*flows, (MISSING_LABEL, MISSING_COLOR)], mode, 4)
+    swatches(axes[2], [*IDENTITY_AND_FLOWS, (MISSING_LABEL, MISSING_COLOR)], mode, 4)
     strip(axes[3], SEQUENTIAL_COLORS, ("Thấp · #F7FBFF", "Cao · #08306B"), mode)
     strip(axes[4], DIVERGING_CMAP, ("Âm · #67001F", "0 · #F7F7F7", "Dương · #053061"), mode)
     fig.savefig(folder / f"palette_{name}.png")
@@ -113,7 +116,7 @@ def save_charts(folder, name, mode):
     fig.suptitle("Áp dụng house style P03", y=0.98)
     fig.text(0.5, 0.90, "Xuất khẩu và cán cân thương mại · Tỷ USD", **SUBTITLE)
     fig.text(0.5, 0.03, "Nguồn dữ liệu minh họa. N/A là giá trị thiếu.", **SOURCE)
-    partner_ax, category_ax, sequential_ax, balance_ax, highlight_ax, empty_ax = axes.flat
+    partner_ax, category_ax, sequential_ax, balance_ax, highlight_ax, key_ax = axes.flat
     draw_bars(partner_ax, "Xuất khẩu theo đối tác", PARTNER_ORDER, EXPORTS, PARTNER_LABELS,
               PARTNER_COLORS, mode, hatches=PARTNER_HATCHES)
     hs_fixed = {key: HS_COLORS[key] if value is not None else MISSING_COLOR for key, value in SECTIONS.items()}
@@ -130,7 +133,8 @@ def save_charts(folder, name, mode):
     highlight = dict(zip(EXPORTS, highlight_colors(EXPORTS, selected, PARTNER_COLORS)))
     draw_bars(highlight_ax, "Làm nổi bật một đối tác", PARTNER_ORDER, EXPORTS, PARTNER_LABELS,
               highlight, mode, emphasis=selected)
-    empty_ax.axis("off")
+    key_ax.set_title("Việt Nam và chiều thương mại", fontsize=13)
+    swatches(key_ax, IDENTITY_AND_FLOWS, mode, 1)
     fig.savefig(folder / f"charts_{name}.png")
     plt.close(fig)
 
