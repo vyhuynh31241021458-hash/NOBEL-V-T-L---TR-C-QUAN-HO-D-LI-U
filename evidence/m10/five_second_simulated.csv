@@ -1,0 +1,6 @@
+dataset,participant,scope_answer,scope_score,message_answer,message_score,magnitude_answer,magnitude_score,issue_ids
+simulated,P01,Đối tác chiếm tỷ trọng thế nào trong XK và NK,1,Hoa Kỳ đứng đầu XK và Trung Quốc đứng đầu NK,1,Trung Quốc gần 44% nhập khẩu,1,I04
+simulated,P02,Tỷ trọng đối tác theo xuất và nhập của Việt Nam,1,Trung Quốc có vẻ lớn nhất ở cả hai,0,Trung Quốc khoảng 44% nhập khẩu,1,I07
+simulated,P03,Thay đổi tỷ trọng theo thị trường xuất và nguồn nhập,1,Hoa Kỳ mua nhiều nhất và Trung Quốc cung cấp nhiều nhất,1,Gần một nửa nhập từ Trung Quốc,1,I04
+simulated,P04,Số tiền Việt Nam mua bán với Trung Quốc,0,Trung Quốc còn bên kia không nhớ,0,26.7% của nhập khẩu,0,I05|I06
+simulated,P05,So tỷ trọng các đối tác xuất và nhập,1,Chỉ chắc Trung Quốc ở bên nhập,0,Không nhớ số,0,I06|I07

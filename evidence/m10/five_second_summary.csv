@@ -1,0 +1,4 @@
+﻿dataset,question,correct,total,percent
+simulated,F1,4,5,80.0
+simulated,F2,2,5,40.0
+simulated,F3,3,5,60.0
