@@ -1,0 +1,12 @@
+﻿f91d5d139834e2ab52e1b5542e6fcca1b1b14336
+M  docs/appendix/t11_makeover.md
+A  docs/appendix/t11_makeover.py
+AA notebooks/05_beyond_flat.ipynb
+A  outputs/beyond_flat/test_accuracy.png
+A  outputs/beyond_flat/test_time.png
+M  outputs/t11_makeover/README.md
+A  outputs/t11_makeover/t11_before_after.png
+A  outputs/t11_makeover/t11_original_masvn.png
+A  outputs/t11_makeover/t11_redesign.png
+A  outputs/t11_makeover/t11_redesign.svg
+?? evidence/m10/

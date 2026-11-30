@@ -1,0 +1,9 @@
+﻿m5_dashboard.ipynb:cell7:88: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+m5_dashboard.ipynb:cell7:104: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+M5 | V1/V2 chạy đủ 5 cell code; 15/15 tham chiếu mỗi bản.
+M5 | 7 bảng tính bằng nhau chính xác; 7 CSV có cùng bytes.
+M5 | C04A/B cùng thang; thứ tự 2024, tiêu đề cột và số hàng đầu đúng.
+M5 | Hai nhãn C01A năm 2005 nằm trên trục và tách nhau.
+T31 | Python: 3 callback đổi ảnh; HS85 nhập khẩu 2019–2024 đủ 6 năm.
+T31 | 40 cặp năm–chiều khớp HHI/CR5 với T30; đầu vào rỗng không sinh hình.
+PASS: Jupyter kernel executed all five M5 V2 code cells, produced an inline image and PNG/PDF.
