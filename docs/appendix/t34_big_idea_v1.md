@@ -1,6 +1,6 @@
 # T34 – Big Idea phiên bản 1
 
-**Người làm:** Vân · **Nguồn:** CEPII BACI HS02 V202601 (USD danh nghĩa), `survey_final.csv`, T32.
+**Người làm:** Vân - **Nguồn:** CEPII BACI HS02 V202601 (USD danh nghĩa), `survey_final.csv`, T32.
 **Quy tắc số liệu:** tỷ trọng đối tác, HHI, CR5 loại S19 và mã tổng hợp (như C04, C05); kim ngạch theo sản phẩm tính trên mọi đối tác (như C01, C02).
 
 ## 1. Big Idea v1

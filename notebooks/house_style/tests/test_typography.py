@@ -91,6 +91,6 @@ class TypographyTests(TestCase):
             ax.set(xlabel="Tháng", ylabel="Tỷ USD", title="Cán cân thương mại")
             ax.legend()
             ax.annotate("Chênh lệch −12.5%", (0, 0), **ANNOTATION)
-            fig.text(0.5, 0.95, "Giá khảo sát · 125,000 ₫", **SUBTITLE)
+            fig.text(0.5, 0.95, "Giá khảo sát - 125,000 ₫", **SUBTITLE)
             fig.text(0.5, 0.02, "Nguồn: Dữ liệu minh họa", **SOURCE)
             canvas.draw()

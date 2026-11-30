@@ -1,8 +1,8 @@
-# P03 · Phiếu phản hồi đồng đẳng
+# P03 - Phiếu phản hồi đồng đẳng
 
 **Trạng thái:** chờ nhóm khác điền. Checklist đề xuất, chưa được đối chiếu với CP4 chính thức.
 
-Nhóm đánh giá ___ · phiên bản ___ · ngày ___ · thiết bị/trình xem ___ · tài liệu đã mở ___.
+Nhóm đánh giá ___ - phiên bản ___ - ngày ___ - thiết bị/trình xem ___ - tài liệu đã mở ___.
 
 Chọn Đạt, Một phần, Cần sửa hoặc Không áp dụng. Ghi bằng chứng đủ để tìm lại vị trí. Dùng High cho lỗi có thể dẫn đến kết luận hoặc quyết định sai, Medium cho lỗi làm tăng thời gian hoặc dễ đọc sai giá trị, Low cho ma sát cục bộ.
 

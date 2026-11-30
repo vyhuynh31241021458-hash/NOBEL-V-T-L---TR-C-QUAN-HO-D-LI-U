@@ -28,7 +28,7 @@ Tham chiếu bài giảng gồm Lecture 2 slide 15–17, 20 và Lecture 3 slide 
 
 Bricolage Grotesque tạo hệ chữ thống nhất cho phần tiêu đề và số liệu. Platypi tạo phân biệt bằng chữ serif ở phần phụ đề và lời diễn giải. Kích thước, màu chữ và nền trắng theo cùng hệ phân cấp của House Style.
 
-`apply_style()` đăng ký các font đi kèm bằng `matplotlib.font_manager.fontManager.addfont()` trước khi áp dụng cấu hình, nên có thể vẽ ngay cả trên máy chưa cài hai font. Bricolage Grotesque dùng ba bản tĩnh Regular 400, Medium 500 và Bold 700 được tạo từ font biến thiên gốc, với độ rộng 100 và cỡ quang học 14. Platypi dùng bản upright gốc. Các tệp font và giấy phép SIL Open Font License 1.1 nằm trong `notebooks/house_style/fonts/` từ gốc repository. [Nguồn Bricolage Grotesque](https://github.com/google/fonts/tree/main/ofl/bricolagegrotesque) · [Nguồn Platypi](https://github.com/google/fonts/tree/main/ofl/platypi)
+`apply_style()` đăng ký các font đi kèm bằng `matplotlib.font_manager.fontManager.addfont()` trước khi áp dụng cấu hình, nên có thể vẽ ngay cả trên máy chưa cài hai font. Bricolage Grotesque dùng ba bản tĩnh Regular 400, Medium 500 và Bold 700 được tạo từ font biến thiên gốc, với độ rộng 100 và cỡ quang học 14. Platypi dùng bản upright gốc. Các tệp font và giấy phép SIL Open Font License 1.1 nằm trong `notebooks/house_style/fonts/` từ gốc repository. [Nguồn Bricolage Grotesque](https://github.com/google/fonts/tree/main/ofl/bricolagegrotesque) - [Nguồn Platypi](https://github.com/google/fonts/tree/main/ofl/platypi)
 
 Trong khối `with apply_style()`, chữ mặc định dùng Bricolage Grotesque. Khi thêm phụ đề, lời diễn giải, KPI hoặc nguồn, truyền bộ thuộc tính theo vai trò.
 
@@ -38,7 +38,7 @@ Trong khối `with apply_style()`, chữ mặc định dùng Bricolage Grotesque
 from house_style.house_style import ANNOTATION, KPI, SOURCE, SUBTITLE
 
 # Đặt các lệnh trong khối with apply_style() của biểu đồ.
-fig.text(0.5, 0.91, "Kim ngạch xuất khẩu · Tỷ USD", **SUBTITLE)
+fig.text(0.5, 0.91, "Kim ngạch xuất khẩu - Tỷ USD", **SUBTITLE)
 ax.annotate("Điểm cần diễn giải", xy=(0, 1), **ANNOTATION)
 ax.text(0.8, 0.9, "125.6", transform=ax.transAxes, **KPI)
 fig.text(0.5, 0.02, "Nguồn: Dữ liệu minh họa", **SOURCE)

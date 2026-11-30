@@ -1,4 +1,4 @@
-# T31 · Hướng dẫn dùng công cụ khám phá
+# T31 - Hướng dẫn dùng công cụ khám phá
 
 ## Mở notebook
 

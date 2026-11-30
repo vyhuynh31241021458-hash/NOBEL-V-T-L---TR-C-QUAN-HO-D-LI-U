@@ -223,7 +223,7 @@ _SECTIONS = (
 HS_ORDER = tuple(code for code, _, _ in _SECTIONS)
 HS_COLORS = MappingProxyType({code: color for code, _, color in _SECTIONS})
 HS_LABELS = MappingProxyType({
-    code: label if code == OTHER else f"{code} · {label}"
+    code: label if code == OTHER else f"{code} - {label}"
     for code, label, _ in _SECTIONS
 })
 

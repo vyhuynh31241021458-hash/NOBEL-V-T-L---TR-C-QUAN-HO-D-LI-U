@@ -1,4 +1,4 @@
-# P03 · T09 · Trừu tượng hóa dữ liệu
+# P03 - T09 - Trừu tượng hóa dữ liệu
 
 | Dataset | Loại dataset | Đơn vị quan sát | Key |
 |---|---|---|---|

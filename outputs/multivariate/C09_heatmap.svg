@@ -796,7 +796,7 @@ L 930.769531 146.653997
      <g id="line2d_59"/>
     </g>
     <g id="text_20">
-     <!-- Năm · so với năm liền trước -->
+     <!-- Năm - so với năm liền trước -->
      <g style="fill: #444444" transform="translate(477.612344 567.549591) scale(0.11 -0.11)">
       <defs>
        <path id="BricolageGrotesque-14pt-4e" d="M 550 0 
@@ -1307,7 +1307,7 @@ z
     <g id="ytick_1">
      <g id="line2d_60"/>
      <g id="text_21">
-      <!-- Trung Quốc · CHN -->
+      <!-- Trung Quốc - CHN -->
       <g style="fill: #444444" transform="translate(85.19625 160.754437) scale(0.09 -0.09)">
        <defs>
         <path id="BricolageGrotesque-14pt-54" d="M 1446 0 
@@ -1586,7 +1586,7 @@ z
     <g id="ytick_2">
      <g id="line2d_61"/>
      <g id="text_22">
-      <!-- Hoa Kỳ · USA -->
+      <!-- Hoa Kỳ - USA -->
       <g style="fill: #444444" transform="translate(104.592656 179.217037) scale(0.09 -0.09)">
        <defs>
         <path id="BricolageGrotesque-14pt-61" d="M 1267 -83 
@@ -1817,7 +1817,7 @@ z
     <g id="ytick_3">
      <g id="line2d_62"/>
      <g id="text_23">
-      <!-- Hàn Quốc · KOR -->
+      <!-- Hàn Quốc - KOR -->
       <g style="fill: #444444" transform="translate(93.604219 199.618856) scale(0.09 -0.09)">
        <defs>
         <path id="BricolageGrotesque-14pt-e0" d="M 1267 -83 
@@ -1969,7 +1969,7 @@ z
     <g id="ytick_4">
      <g id="line2d_63"/>
      <g id="text_24">
-      <!-- Nhật Bản · JPN -->
+      <!-- Nhật Bản - JPN -->
       <g style="fill: #444444" transform="translate(98.634375 218.212237) scale(0.09 -0.09)">
        <defs>
         <path id="BricolageGrotesque-14pt-68" d="M 506 0 
@@ -2244,7 +2244,7 @@ z
     <g id="ytick_5">
      <g id="line2d_64"/>
      <g id="text_25">
-      <!-- Thái Lan · THA -->
+      <!-- Thái Lan - THA -->
       <g style="fill: #444444" transform="translate(100.972969 237.340697) scale(0.09 -0.09)">
        <defs>
         <path id="BricolageGrotesque-14pt-e1" d="M 1267 -83 
@@ -2340,7 +2340,7 @@ z
     <g id="ytick_6">
      <g id="line2d_65"/>
      <g id="text_26">
-      <!-- Hồng Kông (Trung Quốc) · HKG -->
+      <!-- Hồng Kông (Trung Quốc) - HKG -->
       <g style="fill: #444444" transform="translate(31.640625 258.030797) scale(0.09 -0.09)">
        <defs>
         <path id="BricolageGrotesque-14pt-1ed3" d="M 1926 -83 
@@ -2531,7 +2531,7 @@ z
     <g id="ytick_7">
      <g id="line2d_66"/>
      <g id="text_27">
-      <!-- Đức · DEU -->
+      <!-- Đức - DEU -->
       <g style="fill: #444444" transform="translate(117.614531 276.245897) scale(0.09 -0.09)">
        <defs>
         <path id="BricolageGrotesque-14pt-110" d="M 378 2464 
@@ -2683,7 +2683,7 @@ z
     <g id="ytick_8">
      <g id="line2d_67"/>
      <g id="text_28">
-      <!-- Singapore · SGP -->
+      <!-- Singapore - SGP -->
       <g style="fill: #444444" transform="translate(92.117813 295.747716) scale(0.09 -0.09)">
        <defs>
         <path id="BricolageGrotesque-14pt-70" d="M 506 -1037 
@@ -2788,7 +2788,7 @@ z
     <g id="ytick_9">
      <g id="line2d_68"/>
      <g id="text_29">
-      <!-- Malaysia · MYS -->
+      <!-- Malaysia - MYS -->
       <g style="fill: #444444" transform="translate(96.26625 315.200316) scale(0.09 -0.09)">
        <defs>
         <path id="BricolageGrotesque-14pt-4d" d="M 550 0 
@@ -2881,7 +2881,7 @@ z
     <g id="ytick_10">
      <g id="line2d_69"/>
      <g id="text_30">
-      <!-- Ấn Độ · IND -->
+      <!-- Ấn Độ - IND -->
       <g style="fill: #444444" transform="translate(112.000781 336.502837) scale(0.09 -0.09)">
        <defs>
         <path id="BricolageGrotesque-14pt-1ea4" d="M 192 0 
@@ -2986,7 +2986,7 @@ z
     <g id="ytick_11">
      <g id="line2d_70"/>
      <g id="text_31">
-      <!-- Úc · AUS -->
+      <!-- Úc - AUS -->
       <g style="fill: #444444" transform="translate(123.399844 354.249656) scale(0.09 -0.09)">
        <defs>
         <path id="BricolageGrotesque-14pt-da" d="M 2285 -83 
@@ -3032,7 +3032,7 @@ z
     <g id="ytick_12">
      <g id="line2d_71"/>
      <g id="text_32">
-      <!-- Indonesia · IDN -->
+      <!-- Indonesia - IDN -->
       <g style="fill: #444444" transform="translate(96.591094 373.508897) scale(0.09 -0.09)">
        <defs>
         <path id="BricolageGrotesque-14pt-64" d="M 1670 -83 
@@ -3101,7 +3101,7 @@ z
     <g id="ytick_13">
      <g id="line2d_72"/>
      <g id="text_33">
-      <!-- Vương quốc Anh · GBR -->
+      <!-- Vương quốc Anh - GBR -->
       <g style="fill: #444444" transform="translate(64.821094 394.185637) scale(0.09 -0.09)">
        <defs>
         <path id="BricolageGrotesque-14pt-56" d="M 1651 0 
@@ -3225,7 +3225,7 @@ z
     <g id="ytick_14">
      <g id="line2d_73"/>
      <g id="text_34">
-      <!-- Pháp · FRA -->
+      <!-- Pháp - FRA -->
       <g style="fill: #444444" transform="translate(114.492656 412.648237) scale(0.09 -0.09)">
        <defs>
         <path id="BricolageGrotesque-14pt-46" d="M 550 0 
@@ -3264,7 +3264,7 @@ z
     <g id="ytick_15">
      <g id="line2d_74"/>
      <g id="text_35">
-      <!-- Hà Lan · NLD -->
+      <!-- Hà Lan - NLD -->
       <g style="fill: #444444" transform="translate(106.959375 431.866697) scale(0.09 -0.09)">
        <use xlink:href="#BricolageGrotesque-14pt-48"/>
        <use xlink:href="#BricolageGrotesque-14pt-e0" transform="translate(70.099991 0)"/>
@@ -3284,7 +3284,7 @@ z
     <g id="ytick_16">
      <g id="line2d_75"/>
      <g id="text_36">
-      <!-- Canada · CAN -->
+      <!-- Canada - CAN -->
       <g style="fill: #444444" transform="translate(102.467813 451.319297) scale(0.09 -0.09)">
        <use xlink:href="#BricolageGrotesque-14pt-43"/>
        <use xlink:href="#BricolageGrotesque-14pt-61" transform="translate(66.599991 0)"/>
@@ -3304,7 +3304,7 @@ z
     <g id="ytick_17">
      <g id="line2d_76"/>
      <g id="text_37">
-      <!-- Ý · ITA -->
+      <!-- Ý - ITA -->
       <g style="fill: #444444" transform="translate(134.407969 470.906897) scale(0.09 -0.09)">
        <defs>
         <path id="BricolageGrotesque-14pt-dd" d="M 1562 0 
@@ -3340,7 +3340,7 @@ z
     <g id="ytick_18">
      <g id="line2d_77"/>
      <g id="text_38">
-      <!-- Mexico · MEX -->
+      <!-- Mexico - MEX -->
       <g style="fill: #444444" transform="translate(103.476094 490.224497) scale(0.09 -0.09)">
        <defs>
         <path id="BricolageGrotesque-14pt-78" d="M 154 0 
@@ -3396,7 +3396,7 @@ z
     <g id="ytick_19">
      <g id="line2d_78"/>
      <g id="text_39">
-      <!-- Các Tiểu vương quốc Ả Rập TN · ARE -->
+      <!-- Các Tiểu vương quốc Ả Rập TN - ARE -->
       <g style="fill: #444444" transform="translate(7.2 510.991238) scale(0.09 -0.09)">
        <defs>
         <path id="BricolageGrotesque-14pt-1ec3" d="M 1926 -83 
@@ -3541,7 +3541,7 @@ z
     <g id="ytick_20">
      <g id="line2d_79"/>
      <g id="text_40">
-      <!-- Philippines · PHL -->
+      <!-- Philippines - PHL -->
       <g style="fill: #444444" transform="translate(90.300938 529.178916) scale(0.09 -0.09)">
        <use xlink:href="#BricolageGrotesque-14pt-50"/>
        <use xlink:href="#BricolageGrotesque-14pt-68" transform="translate(62.099991 0)"/>
@@ -8829,7 +8829,7 @@ z
    </g>
   </g>
   <g id="text_429">
-   <!-- Tổng xuất khẩu + nhập khẩu · Top 20 đối tác theo kim ngạch cộng dồn 2005–2024 -->
+   <!-- Tổng xuất khẩu + nhập khẩu - Top 20 đối tác theo kim ngạch cộng dồn 2005–2024 -->
    <g style="fill: #555555" transform="translate(210.657031 49.383197) scale(0.12 -0.12)">
     <defs>
      <path id="Platypi-Light-54" d="M 1318 0 
@@ -10948,7 +10948,7 @@ z
    </g>
   </g>
   <g id="text_433">
-   <!-- Nguồn: CEPII BACI HS2002 V202601 · partner_year.csv · USD danh nghĩa -->
+   <!-- Nguồn: CEPII BACI HS2002 V202601 - partner_year.csv - USD danh nghĩa -->
    <g style="fill: #555555" transform="translate(298.990625 704.416397) scale(0.09 -0.09)">
     <defs>
      <path id="BricolageGrotesque-14pt-3a" d="M 603 179 

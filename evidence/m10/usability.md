@@ -1,4 +1,4 @@
-# M10 · Kiểm thử khả năng sử dụng dashboard P03
+# M10 - Kiểm thử khả năng sử dụng dashboard P03
 
 ## Mục tiêu và mẫu
 
@@ -42,43 +42,43 @@ Trong 30 lượt mô phỏng trên V1, 21 đạt (70%), 7 đạt một phần v�
 
 Mở [ảnh dashboard V1](before/dashboard_v1_preview.png) và [ảnh dashboard V2](after/dashboard_v2_preview.png) ở cùng chiều rộng. Dashboard có bốn thẻ KPI ở đầu trang, hai biểu đồ ở hàng giữa và ba biểu đồ ở hàng dưới. Đọc từng mục dưới đây theo thứ tự **thử tác vụ ở V1 → đối chiếu dữ liệu mô phỏng và quan sát trên ảnh → tìm phần V2 đã sửa → kiểm lại**. Đây là hướng dẫn đối chiếu hồ sơ. Khi tổ chức phiên thật, chỉ đọc câu hỏi trong bảng nhiệm vụ và giữ phần đáp án cho người điều phối.
 
-### T1 · Tìm cán cân thương mại năm 2024
+### T1 - Tìm cán cân thương mại năm 2024
 
 1. **Ở V1**, tìm thẻ thứ ba ở đầu trang, ghi “Cán cân 2024”. Thẻ hiển thị **+128.4 tỷ USD**. Để giải nghĩa dấu cộng, có thể nhìn dòng tiêu đề “Xuất siêu” hoặc đối chiếu hai thẻ bên trái, 505.2 tỷ USD xuất khẩu và 376.8 tỷ USD nhập khẩu.
 2. **Ghi nhận.** Cả 5 lượt mô phỏng đều đạt, trung vị 16 giây. P05 kiểm tra bằng cách lấy xuất khẩu trừ nhập khẩu. Quan sát trực tiếp cho thấy phép tính và nghĩa của dấu cộng chưa được ghi trong thẻ V1.
 3. **Ở V2**, xem lại chính thẻ thứ ba. Dòng dưới số có thêm **“Xuất siêu (XK − NK)”**. Giá trị +128.4 tỷ USD khớp với hàng năm 2024 của bảng thương mại. Trong notebook M5, tìm phần **Hàng số liệu**, biến **balance_label** (I10).
 
-### T2 · So sánh bội số tăng của xuất khẩu và nhập khẩu
+### T2 - So sánh bội số tăng của xuất khẩu và nhập khẩu
 
 1. **Ở V1**, số cần tìm nằm trong tiêu đề đầu trang. Xuất khẩu năm 2024 gấp **13.5 lần** và nhập khẩu gấp **9.5 lần** năm 2005. Kiểm bằng hai đầu đường ở **C01A, ô xu hướng bên trái hàng giữa**. Đường xanh liền là xuất khẩu, đường cam đứt là nhập khẩu. Nhãn nhập khẩu 39.7 ở năm 2005 nằm sát trục. Các tỷ lệ +15.5% và +16.1% trong KPI là so với năm 2023.
 2. **Ghi nhận.** 5/5 lượt mô phỏng đạt, trung vị 28 giây. P03 bỏ cách đọc nhãn 39.7 để lấy số trên tiêu đề. P04 ban đầu nhìn nhầm tỷ lệ tăng trong năm trên thẻ KPI rồi đọc lại mốc.
-3. **Ở V2**, hai bội số nằm trên một dòng riêng dưới tiêu đề. Hai nhãn **37.5** và **39.7** ở đầu đường C01A được đưa lên và tách sang hai phía. Phần kiểm tra bằng renderer xác nhận hai nhãn nằm trên trục và không chồng nhau. Trong notebook, tìm **TITLE**, **KEY** và **A · C01A** (I01–I02).
+3. **Ở V2**, hai bội số nằm trên một dòng riêng dưới tiêu đề. Hai nhãn **37.5** và **39.7** ở đầu đường C01A được đưa lên và tách sang hai phía. Phần kiểm tra bằng renderer xác nhận hai nhãn nằm trên trục và không chồng nhau. Trong notebook, tìm **TITLE**, **KEY** và **A - C01A** (I01–I02).
 
-### T3 · Xác định tên ngành và thay đổi tỷ trọng xuất khẩu
+### T3 - Xác định tên ngành và thay đổi tỷ trọng xuất khẩu
 
 1. **Ở V1**, tìm **C02A, biểu đồ cột chồng bên phải hàng giữa**. Tiêu đề nêu Phần XVI và 54.9% năm 2024. Đọc chú giải bên dưới để ghép Phần XVI với **Máy móc, thiết bị điện**, rồi đọc lớp xanh gạch chéo ở đáy cột năm 2005 và 2024. Đáp án là **9.4% → 54.9%**.
 2. **Ghi nhận.** 4/5 lượt mô phỏng đạt, trung vị 44 giây. P04 đọc gần đúng hai tỷ trọng nhưng chưa tìm được tên ngành.
-3. **Ở V2**, tên ngành và cả hai tỷ trọng cùng nằm trong tiêu đề của C02A. Đối chiếu với hai nhãn trên cột và các dòng XVI trong bảng tham chiếu. Trong notebook, tìm **B · C02A** (I03).
+3. **Ở V2**, tên ngành và cả hai tỷ trọng cùng nằm trong tiêu đề của C02A. Đối chiếu với hai nhãn trên cột và các dòng XVI trong bảng tham chiếu. Trong notebook, tìm **B - C02A** (I03).
 
-### T4 · So sánh thay đổi tỷ trọng của Trung Quốc theo hai chiều
+### T4 - So sánh thay đổi tỷ trọng của Trung Quốc theo hai chiều
 
 1. **Ở V1**, ở hàng dưới, ô trái là **C04A xuất khẩu**, ô giữa là **C04B nhập khẩu**. Tìm dòng Trung Quốc trong cả hai ô. Hình tròn rỗng là 2005, hình vuông đặc là 2024. Nhập khẩu từ Trung Quốc tăng từ **17.1% lên 43.8%, tương ứng +26.7 điểm phần trăm**. Xuất khẩu sang Trung Quốc tăng từ **7.6% lên 18.9%, tương ứng +11.3 điểm phần trăm**. Đọc cột thay đổi để so, vì hai trục V1 có vạch cuối khác nhau. Chênh lệch được tính từ số gốc trước khi làm tròn.
 2. **Ghi nhận.** 2/5 lượt mô phỏng đạt, trung vị 81 giây. P02 gọi 26.7 và 11.3 là phần trăm tăng. P04 đọc 43.8% như mức tăng và hết giờ. P05 tìm được chênh lệch của nhập khẩu nhưng thiếu số của xuất khẩu. Trên ảnh V1, số trong cột thay đổi của ô trái nằm sát tên đối tác của ô giữa.
-3. **Ở V2**, cả hai trục chia cùng thang **0–50%**. Mỗi ô đặt riêng cột **2005**, **2024** và **Δ (pp)**, kèm giải thích “pp = điểm phần trăm” dưới hình. Tìm lại dòng Trung Quốc để thấy **+11.3** ở ô trái và **+26.7** ở ô giữa. Kiểm tra kỹ thuật xác nhận giới hạn trục, vạch chia, thứ tự hàng và cột giá trị. Trong notebook, tìm **C, D · C04A/B** và hàm **dumb** (I04–I06).
+3. **Ở V2**, cả hai trục chia cùng thang **0–50%**. Mỗi ô đặt riêng cột **2005**, **2024** và **Δ (pp)**, kèm giải thích “pp = điểm phần trăm” dưới hình. Tìm lại dòng Trung Quốc để thấy **+11.3** ở ô trái và **+26.7** ở ô giữa. Kiểm tra kỹ thuật xác nhận giới hạn trục, vạch chia, thứ tự hàng và cột giá trị. Trong notebook, tìm **C, D - C04A/B** và hàm **dumb** (I04–I06).
 
-### T5 · Đọc và giải thích mức tập trung đối tác
+### T5 - Đọc và giải thích mức tập trung đối tác
 
 1. **Ở V1**, tìm **C05A, ô ngoài cùng bên phải hàng dưới**. Đọc hai nhãn ở đầu mút năm 2024. Đường cam nét đứt là nhập khẩu **2,298 điểm**, đường xanh nét liền là xuất khẩu **1,290 điểm**. HHI cao hơn nghĩa là tỷ trọng thương mại dồn nhiều hơn vào ít đối tác.
 2. **Ghi nhận.** 3/5 lượt mô phỏng đạt, trung vị 63 giây. P04 đọc đúng hai số nhưng chưa giải thích được ý nghĩa. P05 nhận ra nhập khẩu tập trung hơn nhưng gọi đơn vị là triệu USD.
-3. **Ở V2**, tiêu đề ghi **“Nhập khẩu tập trung hơn xuất khẩu”**. Ngay dưới hình có tên đầy đủ và cách diễn giải HHI. Công thức và tập đối tác dùng tính HHI nằm ở chú thích cuối trang. Hai đường và các giá trị được đối chiếu bằng bảng HHI của V1 và V2. Trong notebook, tìm **E · C05A** và dòng chú thích nguồn (I08, I11).
+3. **Ở V2**, tiêu đề ghi **“Nhập khẩu tập trung hơn xuất khẩu”**. Ngay dưới hình có tên đầy đủ và cách diễn giải HHI. Công thức và tập đối tác dùng tính HHI nằm ở chú thích cuối trang. Hai đường và các giá trị được đối chiếu bằng bảng HHI của V1 và V2. Trong notebook, tìm **E - C05A** và dòng chú thích nguồn (I08, I11).
 
-### T6 · Từ số liệu đến một bước điều tra tiếp theo
+### T6 - Từ số liệu đến một bước điều tra tiếp theo
 
 1. **Ở V1**, yêu cầu người đọc nêu một rủi ro có số liệu và một thông tin cần thêm trước khi ưu tiên thị trường. Một câu đạt là “Trung Quốc chiếm **43.8%** nhập khẩu năm 2024, nên cần xem mức tập trung theo chương HS để biết nhóm hàng nào cần điều tra thêm”. Có thể sử dụng các bằng chứng khác nếu diễn giải đúng phạm vi.
 2. **Ghi nhận.** 2/5 lượt mô phỏng đạt, trung vị 103 giây, điểm insight trung bình **1.2/2**. P02 dùng tỷ trọng nhập khẩu để đề xuất chọn ngay một thị trường. P05 nêu được rủi ro nguồn cung nhưng thiếu bước xác minh. V1 có chú thích nguồn và công thức HHI, nhưng chưa chỉ dẫn từ tổng quan quốc gia xuống cấp chương.
 3. **Ở V2**, đọc **dòng cuối của dashboard**. Dòng này hướng người đọc xem theo chương HS và kiểm tra rào cản thị trường qua T31/T32. Kiểm tra kỹ thuật xác nhận dòng này xuất hiện trong bản dựng. Chất lượng insight sau thay đổi cần được đo với sinh viên thật. Trong notebook, tìm câu **Tổng quan cấp quốc gia** (I09).
 
-### Five-Second Test · Kiểm tra thông điệp của hai ô đối tác
+### Five-Second Test - Kiểm tra thông điệp của hai ô đối tác
 
 Mở [ảnh kích thích V1](before/five_second_v1.png). Khi thử, chiếu đúng 5 giây, ẩn ảnh rồi hỏi ba câu trong [quy trình Five-Second Test](five_second.md). Kịch bản mô phỏng cho kết quả **4/5** nhớ đúng chủ đề, **2/5** ghép đúng cả Hoa Kỳ với xuất khẩu và Trung Quốc với nhập khẩu, **3/5** nhớ đúng quy mô nguồn cung. Kiểm tra trực tiếp ảnh V1 sẽ thấy tiêu đề ô XK nói về mức tăng của Trung Quốc, trong khi ô NK cũng nêu Trung Quốc. Mở [ảnh kích thích V2](after/five_second_v2.png) để thấy mỗi ô đã nêu đúng đối tác dẫn đầu năm 2024 và các hàng đã được xếp theo tỷ trọng năm đó (I07). Kết quả ghi nhớ V2 cần thu trong một lượt thử riêng.
 

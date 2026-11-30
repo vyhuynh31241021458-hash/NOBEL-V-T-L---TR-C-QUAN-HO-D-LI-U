@@ -67,14 +67,14 @@ def save_palette(folder, name, mode):
     fig, axes = plt.subplots(5, figsize=(13, 9), layout="constrained",
                              gridspec_kw={"height_ratios": [1.2, 4, 1, 0.5, 0.5]})
     fig.suptitle("Bảng màu P03")
-    for ax, title in zip(axes, ("Đối tác", "HS Section · HS2002", "Việt Nam, chiều thương mại và dữ liệu thiếu",
-                                "Tuần tự · Blues", "Phân kỳ · RdBu")):
+    for ax, title in zip(axes, ("Đối tác", "HS Section - HS2002", "Việt Nam, chiều thương mại và dữ liệu thiếu",
+                                "Tuần tự - Blues", "Phân kỳ - RdBu")):
         ax.set_title(title, fontsize=12)
     swatches(axes[0], [(PARTNER_LABELS[key], PARTNER_COLORS[key]) for key in PARTNER_ORDER], mode, 4)
     swatches(axes[1], [(HS_LABELS[key], HS_COLORS[key]) for key in HS_ORDER], mode, 4)
     swatches(axes[2], [*IDENTITY_AND_FLOWS, (MISSING_LABEL, MISSING_COLOR)], mode, 4)
-    strip(axes[3], SEQUENTIAL_COLORS, ("Thấp · #F7FBFF", "Cao · #08306B"), mode)
-    strip(axes[4], DIVERGING_CMAP, ("Âm · #67001F", "0 · #F7F7F7", "Dương · #053061"), mode)
+    strip(axes[3], SEQUENTIAL_COLORS, ("Thấp - #F7FBFF", "Cao - #08306B"), mode)
+    strip(axes[4], DIVERGING_CMAP, ("Âm - #67001F", "0 - #F7F7F7", "Dương - #053061"), mode)
     fig.savefig(folder / f"palette_{name}.png")
     plt.close(fig)
 
@@ -114,17 +114,17 @@ def save_charts(folder, name, mode):
     fig, axes = plt.subplots(2, 3, figsize=(15, 8))
     fig.subplots_adjust(left=0.16, right=0.96, bottom=0.11, top=0.85, hspace=0.48, wspace=1.15)
     fig.suptitle("Áp dụng house style P03", y=0.98)
-    fig.text(0.5, 0.90, "Xuất khẩu và cán cân thương mại · Tỷ USD", **SUBTITLE)
+    fig.text(0.5, 0.90, "Xuất khẩu và cán cân thương mại - Tỷ USD", **SUBTITLE)
     fig.text(0.5, 0.03, "Nguồn dữ liệu minh họa. N/A là giá trị thiếu.", **SOURCE)
     partner_ax, category_ax, sequential_ax, balance_ax, highlight_ax, key_ax = axes.flat
     draw_bars(partner_ax, "Xuất khẩu theo đối tác", PARTNER_ORDER, EXPORTS, PARTNER_LABELS,
               PARTNER_COLORS, mode, hatches=PARTNER_HATCHES)
     hs_fixed = {key: HS_COLORS[key] if value is not None else MISSING_COLOR for key, value in SECTIONS.items()}
-    draw_bars(category_ax, "HS · Màu theo ngành", HS_ORDER, SECTIONS, HS_LABELS, hs_fixed, mode)
+    draw_bars(category_ax, "HS - Màu theo ngành", HS_ORDER, SECTIONS, HS_LABELS, hs_fixed, mode)
     seq_norm = sequential_norm(0, max(value for value in SECTIONS.values() if value is not None))
     hs_seq = {key: color_for_value(value, cmap=SEQUENTIAL_COLORS, norm=seq_norm)
               for key, value in SECTIONS.items()}
-    draw_bars(sequential_ax, "HS · Màu theo kim ngạch", HS_ORDER, SECTIONS, HS_LABELS, hs_seq, mode)
+    draw_bars(sequential_ax, "HS - Màu theo kim ngạch", HS_ORDER, SECTIONS, HS_LABELS, hs_seq, mode)
     div_norm = diverging_norm(min(BALANCE.values()), max(BALANCE.values()))
     balance_colors = {key: DIVERGING_CMAP(div_norm(value)) for key, value in BALANCE.items()}
     draw_bars(balance_ax, "Cán cân thương mại", PARTNER_ORDER, BALANCE, PARTNER_LABELS,

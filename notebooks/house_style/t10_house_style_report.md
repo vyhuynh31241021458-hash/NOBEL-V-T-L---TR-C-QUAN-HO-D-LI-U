@@ -1,6 +1,6 @@
 > Cập nhật cấu trúc: các module được mô tả trong báo cáo này đã gộp vào `notebooks/house_style/house_style.py`. Tên module cũ là tên các phần code trong file này. Font ở `notebooks/house_style/fonts/`, ảnh và script minh chứng ở `notebooks/house_style/evidence/`, kiểm thử ở `notebooks/house_style/tests/`.
 
-# House Style P03 · Đặc tả thiết kế và báo cáo kiểm chứng
+# House Style P03 - Đặc tả thiết kế và báo cáo kiểm chứng
 
 **Phạm vi:** phiên bản House Style hiện có trong repository, gồm Typography Modern Editorial và bộ ảnh minh chứng. **Kết quả rà soát:** 14/14 kiểm thử tự động đạt trong lần chạy phục vụ báo cáo. Các hình dùng số liệu minh họa để kiểm chứng cách trình bày. Mọi đề xuất trong báo cáo được ghi riêng với quy chuẩn đã triển khai.
 
@@ -26,7 +26,7 @@ Phong cách **Modern Editorial** kết hợp chữ sans-serif cho dữ liệu v�
 | **Decluttering** | Lecture 3, slide 32–36, Tutorial 3 chương 3 | Ẩn viền trên và phải, tắt lưới nền và dùng nhãn trực tiếp. Biểu đồ cán cân giữ vạch 0 để phân biệt hai phía. | `theme.py`, Hình 2 |
 | **Accessibility** | Lecture 3, slide 43–44, 47, 49, Tutorial 3 §6.5–6.6 | Đối chiếu màu gốc với thang xám và mô phỏng CVD. Tên, họa tiết, nét, dấu số và vị trí hỗ trợ khi màu khó phân biệt. | `accessibility.py`, Hình 3–10 |
 
-Lecture 3, slide 56 yêu cầu bộ màu phân loại cố định, một thang tuần tự, một thang phân kỳ, font, định dạng số và bằng chứng khả năng đọc. **Bricolage Grotesque, Platypi, các mã HEX, bố cục, số nhóm đối tác và PNG 300 DPI** là các lựa chọn của P03. Tutorial chương 7 minh họa PNG 200 DPI và PDF tùy mục đích. Yêu cầu vẽ lại một biểu đồ đã công bố thuộc phần bàn giao M3 rộng hơn. [Lecture 2][lec2] · [Lecture 3][lec3] · [Tutorial 3][tut3]
+Lecture 3, slide 56 yêu cầu bộ màu phân loại cố định, một thang tuần tự, một thang phân kỳ, font, định dạng số và bằng chứng khả năng đọc. **Bricolage Grotesque, Platypi, các mã HEX, bố cục, số nhóm đối tác và PNG 300 DPI** là các lựa chọn của P03. Tutorial chương 7 minh họa PNG 200 DPI và PDF tùy mục đích. Yêu cầu vẽ lại một biểu đồ đã công bố thuộc phần bàn giao M3 rộng hơn. [Lecture 2][lec2] - [Lecture 3][lec3] - [Tutorial 3][tut3]
 
 ## 3. Nhận diện thị giác
 
@@ -61,7 +61,7 @@ Bảng màu đối tác dùng các sắc khác nhau để nhận diện, trong k
 | **Platypi** | Serif, bản upright. Dùng cho phụ đề và chú thích diễn giải khi truyền đúng style theo vai trò. | Chân chữ và dáng chữ khác biệt tạo tín hiệu rằng đoạn này cung cấp bối cảnh. Hình 2 minh họa phụ đề Platypi dưới tiêu đề Bricolage Grotesque. Bài test render minh họa thêm chú thích Platypi. [Nguồn Platypi][platypi] |
 | **DejaVu Sans** | Sans-serif dự phòng, đứng thứ hai trong cả hai danh sách font. | Giữ một lựa chọn thay thế trong môi trường Matplotlib. Bộ test hiện xác nhận cấu hình thứ tự và kiểm tra trực tiếp glyph của hai họ font chính. |
 
-Hai họ chính có giấy phép **SIL Open Font License 1.1** đi kèm trong `fonts/`. `register_fonts()` tìm tệp theo đường dẫn của module, đăng ký bằng `font_manager.fontManager.addfont()` và ghi nhớ lần đăng ký trong tiến trình Python. `apply_style()` dùng `rc_context()` để áp dụng cấu hình và phục hồi các giá trị `rcParams` khi thoát khối. [Giấy phép Bricolage Grotesque][oflb] · [Giấy phép Platypi][oflp] · [Matplotlib Font Manager][mplfont]
+Hai họ chính có giấy phép **SIL Open Font License 1.1** đi kèm trong `fonts/`. `register_fonts()` tìm tệp theo đường dẫn của module, đăng ký bằng `font_manager.fontManager.addfont()` và ghi nhớ lần đăng ký trong tiến trình Python. `apply_style()` dùng `rc_context()` để áp dụng cấu hình và phục hồi các giá trị `rcParams` khi thoát khối. [Giấy phép Bricolage Grotesque][oflb] - [Giấy phép Platypi][oflp] - [Matplotlib Font Manager][mplfont]
 
 ### 4.2. Phân cấp Typography
 
@@ -97,7 +97,7 @@ README ghi tiêu chí tham chiếu là tổng xuất khẩu + nhập khẩu tron
 
 `partner_group()` chuẩn hóa khoảng trắng và chữ hoa. Mã ba chữ hợp lệ về hình thức ngoài bảng được gom vào `Other`. Một số mã tổng hợp như `WLD` và giá trị thiếu trả về `None`. Việc kiểm tra hiện dựa trên mẫu ba chữ và danh sách loại trừ, nên cần đối chiếu danh mục nguồn khi sử dụng mã BACI có chữ số.
 
-**Đối chiếu T09:** Top 5 theo `network_nodes.csv` là `156/CHN`, `842/USA`, `410/KOR`, `392/JPN` và `490/S19`. Thái Lan đứng hạng 6 trong bảng đó. `S19` là thực thể **Other Asia, nes** của nguồn, và sẽ trả về `None` nếu truyền vào bộ phân nhóm hiện tại do có chữ số. Do đó nhãn mô tả bảng hiện hành cần hiểu theo danh sách cố định mà code đang dùng. Hình 6 cho thấy vàng của Hoa Kỳ và cam của Thái Lan tiến gần nhau trong mô phỏng deutan. Mẫu vẫn có tên và họa tiết khác nhau. [Bảng nút mạng][nodes] · [T09][t09]
+**Đối chiếu T09:** Top 5 theo `network_nodes.csv` là `156/CHN`, `842/USA`, `410/KOR`, `392/JPN` và `490/S19`. Thái Lan đứng hạng 6 trong bảng đó. `S19` là thực thể **Other Asia, nes** của nguồn, và sẽ trả về `None` nếu truyền vào bộ phân nhóm hiện tại do có chữ số. Do đó nhãn mô tả bảng hiện hành cần hiểu theo danh sách cố định mà code đang dùng. Hình 6 cho thấy vàng của Hoa Kỳ và cam của Thái Lan tiến gần nhau trong mô phỏng deutan. Mẫu vẫn có tên và họa tiết khác nhau. [Bảng nút mạng][nodes] - [T09][t09]
 
 ### 5.2. HS Section
 
@@ -155,11 +155,11 @@ Chưa có generic categorical palette cho điểm bán, thương hiệu hoặc n
 | 0.5 | `#6AAED6` | Mốc lấy mẫu giữa |
 | 1.0 | `#08306B` | Cao, đậm |
 
-Dải màu trực quan nằm ở Hình 1, bản xám ở Hình 9. Code lấy `Blues` mặc định của Matplotlib, dùng `Normalize` và đặt màu thiếu `#EEEEEE`. Giá trị hữu hạn được đưa về miền màu từ giới hạn do hình chọn. Khi hai giới hạn bằng nhau, module nới cận trên thêm `max(1, abs(vmax) * 0.01)`. Với dữ liệu không âm, mẫu HS dùng 0 và giá trị lớn nhất có mặt. Với FDI có thể âm, miền màu cần bao gồm số âm nếu mục đích là so độ lớn theo thứ tự. Các hình so cùng chỉ tiêu và đơn vị nên dùng chung giới hạn. Kiểm thử xác nhận độ sáng giảm đều qua 256 mẫu trong thang xám. Mã giữa đo được lệch một nấc đỏ so với `#6BAED6` từng nêu trong đặc tả nội bộ. [Matplotlib · Choosing Colormaps][mplcolors]
+Dải màu trực quan nằm ở Hình 1, bản xám ở Hình 9. Code lấy `Blues` mặc định của Matplotlib, dùng `Normalize` và đặt màu thiếu `#EEEEEE`. Giá trị hữu hạn được đưa về miền màu từ giới hạn do hình chọn. Khi hai giới hạn bằng nhau, module nới cận trên thêm `max(1, abs(vmax) * 0.01)`. Với dữ liệu không âm, mẫu HS dùng 0 và giá trị lớn nhất có mặt. Với FDI có thể âm, miền màu cần bao gồm số âm nếu mục đích là so độ lớn theo thứ tự. Các hình so cùng chỉ tiêu và đơn vị nên dùng chung giới hạn. Kiểm thử xác nhận độ sáng giảm đều qua 256 mẫu trong thang xám. Mã giữa đo được lệch một nấc đỏ so với `#6BAED6` từng nêu trong đặc tả nội bộ. [Matplotlib - Choosing Colormaps][mplcolors]
 
 ### 5.7. Thang phân kỳ
 
-`RdBu` được lấy mẫu lại 257 mức. Ba mốc đo trong test là **âm `#67001F` → 0 `#F7F7F7` → dương `#053061`**. `TwoSlopeNorm` dùng giới hạn `±max(abs(vmin), abs(vmax))`. Nếu toàn bộ miền bằng 0, dùng giới hạn `−1` và `+1`, nên 0 vẫn nhận màu trung tính. Hàm từ chối giới hạn vô hạn hoặc thứ tự cận sai. Mục tiêu của mã hóa là xác định phía và độ lệch khỏi mốc, ví dụ cán cân thương mại, tăng trưởng GDP hoặc chênh lệch BACI–WDI nếu câu hỏi phân tích lấy 0 làm mốc. Hai đầu có thể gần nhau ở bản xám, nên Hình 10 giữ dấu số và vạch 0. Giới hạn đối xứng áp dụng cho **miền màu**. Trục cán cân trong ảnh có khoảng đệm riêng cho nhãn. [Lecture 3, slide 48][lec3] · [Matplotlib · Colormap normalization][mplnorm]
+`RdBu` được lấy mẫu lại 257 mức. Ba mốc đo trong test là **âm `#67001F` → 0 `#F7F7F7` → dương `#053061`**. `TwoSlopeNorm` dùng giới hạn `±max(abs(vmin), abs(vmax))`. Nếu toàn bộ miền bằng 0, dùng giới hạn `−1` và `+1`, nên 0 vẫn nhận màu trung tính. Hàm từ chối giới hạn vô hạn hoặc thứ tự cận sai. Mục tiêu của mã hóa là xác định phía và độ lệch khỏi mốc, ví dụ cán cân thương mại, tăng trưởng GDP hoặc chênh lệch BACI–WDI nếu câu hỏi phân tích lấy 0 làm mốc. Hai đầu có thể gần nhau ở bản xám, nên Hình 10 giữ dấu số và vạch 0. Giới hạn đối xứng áp dụng cho **miền màu**. Trục cán cân trong ảnh có khoảng đệm riêng cho nhãn. [Lecture 3, slide 48][lec3] - [Matplotlib - Colormap normalization][mplnorm]
 
 ### 5.8. Quy tắc chọn chế độ
 
@@ -208,7 +208,7 @@ Dải màu trực quan nằm ở Hình 1, bản xám ở Hình 9. Code lấy `Bl
 | Số lượt, thứ hạng, khối lượng `q`, quy cách | Lượt, hạng, tấn hoặc `spec_unit` | Số theo đơn vị nguồn | 0, có thể chỉ định | `1,250` lượt. Đơn vị tấn hoặc quy cách thêm qua nhãn trục hoặc ở nơi gọi. | `format_number()` |
 | Năm | Năm dương lịch | YYYY | 0 | `2024`, không chèn dấu nhóm nghìn. | `format_year()` |
 
-`format_number()` làm tròn ở bước hiển thị, dùng dấu phẩy tách hàng nghìn, dấu chấm cho phần thập phân và dấu trừ Unicode `−`. Giá trị sau làm tròn về 0 hiển thị như `0` hoặc `0.0` theo độ chính xác. `None`, NaN và vô hạn hiển thị `N/A` với các hàm số hiện hành. T09 còn có ngày và giờ khảo sát, nhưng package chưa có formatter riêng cho hai trường này. **Mã HS2, HS6 và mã định danh cần giữ dạng chuỗi** ở bước đọc dữ liệu và làm nhãn, để `01` giữ số 0 đầu. [T09][t09] · [Từ điển dữ liệu][dict]
+`format_number()` làm tròn ở bước hiển thị, dùng dấu phẩy tách hàng nghìn, dấu chấm cho phần thập phân và dấu trừ Unicode `−`. Giá trị sau làm tròn về 0 hiển thị như `0` hoặc `0.0` theo độ chính xác. `None`, NaN và vô hạn hiển thị `N/A` với các hàm số hiện hành. T09 còn có ngày và giờ khảo sát, nhưng package chưa có formatter riêng cho hai trường này. **Mã HS2, HS6 và mã định danh cần giữ dạng chuỗi** ở bước đọc dữ liệu và làm nhãn, để `01` giữ số 0 đầu. [T09][t09] - [Từ điển dữ liệu][dict]
 
 ## 8. Liên kết với Data Abstraction
 
@@ -227,7 +227,7 @@ Dải màu trực quan nằm ở Hình 1, bản xám ở Hình 9. Code lấy `Bl
 | Khảo sát | `origin_country`, `brand_origin`, `made_in_vietnam`, `store` | Thuộc tính danh nghĩa và Boolean. | Dùng nhãn hoặc palette theo câu hỏi. Tách xuất xứ sản phẩm và nước gắn với thương hiệu. | Chưa có palette chuyên biệt. |
 | Khảo sát | `price_vnd`, `price_normalized`, `price_comparison_unit`, `product_count` | Giá, đơn vị đã chuẩn hóa và số lượt ghi nhận. | Trục số hoặc thang tuần tự. Chỉ so giá chuẩn hóa trong đơn vị có thể so sánh. | `format_vnd()`, `format_number()`, `sequential.py`. |
 
-House Style áp dụng kiểu dữ liệu và đơn vị do T09 mô tả. Khâu tính KPI, ghép dữ liệu và xác định đơn vị quan sát thuộc quy trình phân tích của dự án. [T09 · Trừu tượng hóa dữ liệu][t09]
+House Style áp dụng kiểu dữ liệu và đơn vị do T09 mô tả. Khâu tính KPI, ghép dữ liệu và xác định đơn vị quan sát thuộc quy trình phân tích của dự án. [T09 - Trừu tượng hóa dữ liệu][t09]
 
 ## 9. Triển khai kỹ thuật và cách sử dụng
 
@@ -403,11 +403,11 @@ Mô phỏng CVD nhận RGB chuẩn hóa, dùng Colorspacious với mô hình Mac
 
 1. Tài liệu học phần *Data and Visualization Models*, Lecture 2, slide 8–20. [Lecture 2][lec2]
 2. Tài liệu học phần *Vision, Perception and Design Principles*, Lecture 3, slide 7–49 và 56–57. [Lecture 3][lec3]
-3. *Tutorial 3 · Design for the eye*, chương 3, 6 và 7. [Tutorial 3][tut3]
-4. Nhóm P03. T09 · Trừu tượng hóa dữ liệu, từ điển dữ liệu và nguồn thứ hạng nút mạng. [T09][t09] · [Từ điển dữ liệu][dict] · [BACI network nodes][nodes]
-5. Nhóm P03. House Style, nguồn trực tiếp của các palette phân loại và mã HEX đặc thù dự án. [README][readme] · [Partner Palette](house_style.py) · [HS Palette](house_style.py) · [Trade Flow](house_style.py)
-6. Google Fonts và các tác giả font. [Bricolage Grotesque][bricolage] · [Platypi][platypi] · [Giấy phép đi kèm][oflb] · [Giấy phép Platypi][oflp]
-7. Matplotlib. [Choosing Colormaps][mplcolors] · [Colormap normalization][mplnorm] · [Font Manager API][mplfont]
+3. *Tutorial 3 - Design for the eye*, chương 3, 6 và 7. [Tutorial 3][tut3]
+4. Nhóm P03. T09 - Trừu tượng hóa dữ liệu, từ điển dữ liệu và nguồn thứ hạng nút mạng. [T09][t09] - [Từ điển dữ liệu][dict] - [BACI network nodes][nodes]
+5. Nhóm P03. House Style, nguồn trực tiếp của các palette phân loại và mã HEX đặc thù dự án. [README][readme] - [Partner Palette](house_style.py) - [HS Palette](house_style.py) - [Trade Flow](house_style.py)
+6. Google Fonts và các tác giả font. [Bricolage Grotesque][bricolage] - [Platypi][platypi] - [Giấy phép đi kèm][oflb] - [Giấy phép Platypi][oflp]
+7. Matplotlib. [Choosing Colormaps][mplcolors] - [Colormap normalization][mplnorm] - [Font Manager API][mplfont]
 8. Colorspacious. Tài liệu không gian màu và mô phỏng CVD theo Machado, Oliveira và Fernandes. [Colorspacious Reference][cvd]
 
 Ba PDF bài giảng được tham chiếu theo bản cung cấp ở thư mục cha của repo. Khi gửi riêng báo cáo, các ảnh minh chứng cần đi cùng đường dẫn tương đối trong `notebooks/house_style/evidence/`.

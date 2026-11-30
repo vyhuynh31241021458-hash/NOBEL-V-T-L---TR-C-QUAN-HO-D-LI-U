@@ -68,10 +68,10 @@ def draw_redesign(fig, ax, table):
 def main():
     table = read_exports()
     ratio = table.loc[2024, "Hoa Kỳ"] / table.loc[2024, "Trung Quốc"]
-    subtitle = (f"Xuất khẩu hàng hóa theo thị trường, 2005–2024 · năm 2024 Hoa Kỳ "
+    subtitle = (f"Xuất khẩu hàng hóa theo thị trường, 2005–2024 - năm 2024 Hoa Kỳ "
                 f"{format_number(table.loc[2024, 'Hoa Kỳ'], 1)} tỷ USD, gấp "
                 f"{format_number(ratio, 1)} lần Trung Quốc")
-    source = "Nguồn: CEPII BACI HS2002 V202601, partner_year.csv của P03 · EU-27 theo thành phần hiện nay cho mọi năm"
+    source = "Nguồn: CEPII BACI HS2002 V202601, partner_year.csv của P03 - EU-27 theo thành phần hiện nay cho mọi năm"
 
     with apply_style():
         fig, ax = plt.subplots(figsize=SLIDE_SIZE)
@@ -87,13 +87,13 @@ def main():
         fig, (left, right) = plt.subplots(1, 2, figsize=(16, 6.75),
                                           gridspec_kw={"width_ratios": [1, 1.15]})
         fig.subplots_adjust(left=0.02, right=0.90, top=0.82, bottom=0.12, wspace=0.12)
-        fig.suptitle("T11 · Chart makeover: xuất khẩu của Việt Nam theo thị trường")
+        fig.suptitle("T11 - Chart makeover: xuất khẩu của Việt Nam theo thị trường")
         left.imshow(mpimg.imread(ORIGINAL))
         left.set_axis_off()
         left.set_title("Trước: MASVN, Vietnam's exports by market", fontsize=13)
         draw_redesign(fig, right, table)
         right.set_title(f"Sau: {TITLE}", fontsize=13)
-        fig.text(0.5, 0.03, "Trước: MASVN Macro Report 10/2024, tr. 11, số liệu tháng 01/2023–09/2024 · "
+        fig.text(0.5, 0.03, "Trước: MASVN Macro Report 10/2024, tr. 11, số liệu tháng 01/2023–09/2024 - "
                  "Sau: " + source.removeprefix("Nguồn: "), **SOURCE)
         fig.savefig(OUT / "t11_before_after.png")
         plt.close(fig)

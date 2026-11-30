@@ -1,6 +1,6 @@
-# P03 · Data cards
+# P03 - Data cards
 
-## BACI · CEPII
+## BACI - CEPII
 
 | Mục | Mô tả |
 |---|---|
@@ -13,11 +13,11 @@
 | Cách biên soạn và xử lý | CEPII đối chiếu khai báo của bên xuất khẩu và bên nhập khẩu từ UN Comtrade, điều chỉnh khác biệt định giá CIF/FOB và xét độ tin cậy của bên báo cáo. P03 lọc theo năm, xác định chiều thương mại theo vai trò xuất hoặc nhập của Việt Nam và tổng hợp mã HS6 lên cấp chương. |
 | Vấn đề đã biết | Mã BACI `490` / `S19` biểu thị nhóm **Other Asia, nes**. P03 giữ nhóm này khi đối chiếu tổng kim ngạch. Khảo sát dùng HS2022, còn BACI dùng HS2002. P03 chỉ đối chiếu ở cấp chương hai ký tự vì phạm vi chương có thể thay đổi giữa các phiên bản. Kim ngạch tính theo USD danh nghĩa chịu ảnh hưởng của giá và tỷ giá. |
 
-## World Development Indicators · World Bank
+## World Development Indicators - World Bank
 
 | Mục | Mô tả |
 |---|---|
-| Nguồn | [World Development Indicators – World Bank DataBank](https://databank.worldbank.org/source/world-development-indicators) · [Siêu dữ liệu chỉ số WDI](https://databank.worldbank.org/metadataglossary/world-development-indicators/series) |
+| Nguồn | [World Development Indicators – World Bank DataBank](https://databank.worldbank.org/source/world-development-indicators) - [Siêu dữ liệu chỉ số WDI](https://databank.worldbank.org/metadataglossary/world-development-indicators/series) |
 | Ngày truy cập và tải | Nhóm truy cập và tải dữ liệu ngày **27/10/2026**, khoảng **11:36:53 (UTC+7)**. Bản dữ liệu đã làm sạch dùng trong P03 được lưu tại `wdi_vietnam_clean.csv`. |
 | Giấy phép | Dữ liệu World Bank áp dụng [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) theo điều khoản sử dụng dữ liệu, trừ trường hợp có điều kiện riêng theo nguồn hoặc chỉ số. Khi sử dụng, ghi nguồn World Bank, *World Development Indicators*. [Điều khoản sử dụng dữ liệu World Bank](https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets) |
 | Phạm vi và đơn vị quan sát | Việt Nam (`VNM`), **2005–2024**, gồm **20 quan sát quốc gia–năm**. Các chỉ số sử dụng gồm GDP, tăng trưởng GDP, FDI ròng vào, tỷ lệ thương mại hàng hóa trên GDP và kim ngạch xuất khẩu hàng hóa. |
@@ -25,11 +25,11 @@
 | Đơn vị đo | GDP, FDI ròng vào và kim ngạch xuất khẩu hàng hóa được ghi bằng USD hiện hành. Tăng trưởng GDP và tỷ lệ thương mại hàng hóa trên GDP được ghi bằng phần trăm. |
 | Vấn đề đã biết | Chênh lệch kim ngạch xuất khẩu hàng hóa được tính bằng `100 × (BACI − WDI) / WDI`. Trong dữ liệu P03, BACI cao hơn WDI trong cả 20 năm. Chênh lệch thấp nhất là **7,67% năm 2011**, cao nhất là **24,80% năm 2024**. Có **13/20 năm** nằm trong khoảng 15–25%. Khác biệt về phương pháp biên soạn và phạm vi thống kê là những khả năng cần kiểm chứng. |
 
-## Khảo sát điểm bán · Nhóm P03
+## Khảo sát điểm bán - Nhóm P03
 
 | Mục | Mô tả |
 |---|---|
-| Nguồn | Dữ liệu sơ cấp do nhóm P03 thu thập. [Bảng tổng khảo sát gốc (398 mẫu)](survey/data_raw/survey_398.csv) · [Bảng khảo sát đã làm sạch](survey/data_clean/t01_survey_clean.csv) · [Bảng ghép T05](survey/data_clean/t05_survey_final.csv) |
+| Nguồn | Dữ liệu sơ cấp do nhóm P03 thu thập. [Bảng tổng khảo sát gốc (398 mẫu)](survey/data_raw/survey_398.csv) - [Bảng khảo sát đã làm sạch](survey/data_clean/t01_survey_clean.csv) - [Bảng ghép T05](survey/data_clean/t05_survey_final.csv) |
 | Ngày và phiên bản | Hai đợt khảo sát diễn ra ngày **12/11/2026** và **22/11/2026** theo trường ngày khảo sát. Bản bàn giao T05/T06 gồm **398 mã mẫu**. |
 | Giấy phép | Dữ liệu do nhóm thu thập. Nhóm chưa công bố giấy phép mở. |
 | Phạm vi và đơn vị quan sát | AEON Bình Tân và GO! An Lạc có **175 mẫu mỗi nơi**. AEON Tạ Quang Bửu có **13 mẫu**, GO! Tô Hiến Thành có **35 mẫu**. Mỗi dòng là một lượt ghi nhận sản phẩm tại một điểm bán, định danh bằng `record_id`. |

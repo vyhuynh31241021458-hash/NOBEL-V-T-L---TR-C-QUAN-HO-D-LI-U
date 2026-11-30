@@ -43,7 +43,7 @@ def main():
         fig, panels = plt.subplots(1, 2, figsize=SLIDE_SIZE)
         fig.subplots_adjust(left=0.10, right=0.96, top=0.74, bottom=0.21, wspace=0.36)
         fig.suptitle("Cán cân thương mại hàng hóa của Việt Nam")
-        fig.text(0.5, 0.88, "BACI · Việt Nam · 2023–2024", **SUBTITLE)
+        fig.text(0.5, 0.88, "BACI - Việt Nam - 2023–2024", **SUBTITLE)
 
         for ax, title, baseline, ticks in (
             (panels[0], "A. Biểu đồ trung thực", 0, range(0, UPPER_LIMIT + 1, 20)),

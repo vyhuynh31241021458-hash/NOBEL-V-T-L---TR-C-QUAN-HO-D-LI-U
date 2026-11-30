@@ -1,10 +1,10 @@
-﻿# T33 · Đối chiếu hoạt ảnh và biểu đồ tĩnh
+﻿# T33 - Đối chiếu hoạt ảnh và biểu đồ tĩnh
 
 ## Phạm vi
 
 Cả hai bản dùng xuất khẩu hàng hóa danh nghĩa của Việt Nam trong giai đoạn 2005–2024 từ `data/clean/partner_year.csv` (CEPII BACI HS2002 V202601). Chọn năm đối tác có tổng kim ngạch lớn nhất cả kỳ là Hoa Kỳ, Trung Quốc, Nhật Bản, Hàn Quốc và Đức. Mỗi năm xếp hạng trong đúng nhóm cố định này. Bản động dùng thanh ngang và thang **0–150 tỷ USD** cố định. Bản tĩnh dùng một ô cho mỗi đối tác, hạng 1 ở trên và mỗi điểm là một năm. Hai bản dùng cùng màu theo đối tác.
 
-[Hoạt ảnh HTML](../../outputs/story/animation/T33_partner_rank_animation.html) · [Bản tĩnh PNG](../../outputs/story/animation/T33_partner_rank_static.png) · [Notebook](../../notebooks/story/T33_animation.ipynb)
+[Hoạt ảnh HTML](../../outputs/story/animation/T33_partner_rank_animation.html) - [Bản tĩnh PNG](../../outputs/story/animation/T33_partner_rank_static.png) - [Notebook](../../notebooks/story/T33_animation.ipynb)
 
 ## Quan sát đọc thử ngày 29/11/2026
 

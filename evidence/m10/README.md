@@ -1,4 +1,4 @@
-# M10 · Đánh giá và cải thiện P03
+# M10 - Đánh giá và cải thiện P03
 
 Dashboard M5 tổng hợp thương mại hàng hóa Việt Nam 2005–2024 theo quy mô, cơ cấu xuất khẩu và tập trung đối tác. M10 lấy dashboard Python tĩnh làm bản đánh giá và chỉnh sửa. T31 được kiểm kỹ thuật như explorer bổ trợ.
 
@@ -7,13 +7,13 @@ Dashboard M5 tổng hợp thương mại hàng hóa Việt Nam 2005–2024 theo 
 | Đầu ra | Tệp |
 | --- | --- |
 | Bối cảnh, đối tượng, luồng sử dụng, lịch sử và kiểm định lồng nhau | [Khảo sát dự án](project_assessment.md) |
-| Quy trình, nhiệm vụ, tiêu chí và phân tích usability | [Báo cáo](usability.md) · [Lượt mô phỏng](usability_simulated.csv) · [Tổng hợp](usability_summary.csv) · [Phiếu phiên thật](usability_live_template.csv) |
-| Five-Second Test của C04A/B | [Báo cáo](five_second.md) · [Câu trả lời mô phỏng](five_second_simulated.csv) · [Tổng hợp](five_second_summary.csv) · [Ảnh V1](before/five_second_v1.png) · [Ảnh V2](after/five_second_v2.png) |
-| Cộng tác và đánh giá đồng đẳng | [Bản nháp gửi](peer_review_outgoing.md) · [Phiếu chờ phản hồi](peer_review_incoming.md) · [Self-review](self_review.md) |
-| Nhật ký cải tiến | [Bảng vị trí từng thay đổi](verification.md#vị-trí-các-cải-tiến-trên-dashboard) · [improvement_log.csv](improvement_log.csv) |
-| Bằng chứng | [Trước](before/) · [Sau](after/) · [Báo cáo kiểm chứng](verification.md) |
-| Code và bản V2 | [Notebook M5](../../notebooks/m5_dashboard.ipynb) · [PNG](../../outputs/dashboard/dashboard_v2.png) · [PDF](../../outputs/dashboard/dashboard_v2.pdf) |
-| Tái tạo | [Tính chỉ số mô phỏng](summarize.py) · [Kiểm tra và xuất hình](verify.py) |
+| Quy trình, nhiệm vụ, tiêu chí và phân tích usability | [Báo cáo](usability.md) - [Lượt mô phỏng](usability_simulated.csv) - [Tổng hợp](usability_summary.csv) - [Phiếu phiên thật](usability_live_template.csv) |
+| Five-Second Test của C04A/B | [Báo cáo](five_second.md) - [Câu trả lời mô phỏng](five_second_simulated.csv) - [Tổng hợp](five_second_summary.csv) - [Ảnh V1](before/five_second_v1.png) - [Ảnh V2](after/five_second_v2.png) |
+| Cộng tác và đánh giá đồng đẳng | [Bản nháp gửi](peer_review_outgoing.md) - [Phiếu chờ phản hồi](peer_review_incoming.md) - [Self-review](self_review.md) |
+| Nhật ký cải tiến | [Bảng vị trí từng thay đổi](verification.md#vị-trí-các-cải-tiến-trên-dashboard) - [improvement_log.csv](improvement_log.csv) |
+| Bằng chứng | [Trước](before/) - [Sau](after/) - [Báo cáo kiểm chứng](verification.md) |
+| Code và bản V2 | [Notebook M5](../../notebooks/m5_dashboard.ipynb) - [PNG](../../outputs/dashboard/dashboard_v2.png) - [PDF](../../outputs/dashboard/dashboard_v2.pdf) |
+| Tái tạo | [Tính chỉ số mô phỏng](summarize.py) - [Kiểm tra và xuất hình](verify.py) |
 
 ## M10 đã kiểm tra gì và chỉnh ở đâu?
 
@@ -28,7 +28,7 @@ Người chấm có thể mở [hướng dẫn đối chiếu từng tác vụ](
 | Chạy lại V1 và V2 với cùng CSV, chạy kernel Jupyter, kiểm phần dựng hình và House Style | Mỗi bản đạt 15/15 đối chiếu. Bảy CSV xuất giống từng byte. V2 tạo ảnh inline, PNG/PDF. Hai nhãn C01A năm 2005 tách nhau trên renderer. Cả 14 test House Style đạt. | **Code V2** ở mục 3 trong notebook M5. **Ảnh và PDF** ở outputs/dashboard. Bằng chứng kiểm tra lại nằm trong thư mục after. |
 | Kiểm thử kỹ thuật explorer T31 ở phía Python | Ba bộ lọc đổi được ảnh. Cell kiểm tra cuối trỏ tới đường dẫn T30 cũ. | I12 ghi đề xuất sửa đường dẫn trong notebook T31. Frontend Jupyter của T31 còn chờ kiểm tra. |
 
-[Ảnh V1](before/dashboard_v1_preview.png) · [Ảnh V2](after/dashboard_v2_preview.png) · [Vị trí từng thay đổi trong code](verification.md#vị-trí-các-cải-tiến-trên-dashboard) · [Nhật ký đầy đủ](improvement_log.csv)
+[Ảnh V1](before/dashboard_v1_preview.png) - [Ảnh V2](after/dashboard_v2_preview.png) - [Vị trí từng thay đổi trong code](verification.md#vị-trí-các-cải-tiến-trên-dashboard) - [Nhật ký đầy đủ](improvement_log.csv)
 
 Các tỷ lệ usability và Five-Second Test ở trên thuộc **mô phỏng V1**. Việc kiểm lại V2 đã xác nhận thay đổi trên hình và số liệu. Tác động đến thời gian, tỷ lệ hoàn thành và insight cần đo với sinh viên thật. Peer review hiện có self-review và phiếu chờ nhóm khác phản hồi.
 

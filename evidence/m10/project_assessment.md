@@ -11,7 +11,7 @@
 
 Luồng đọc bắt đầu ở KPI/C01 để hiểu quy mô và xu hướng, qua C02 để thấy vai trò nhóm ngành, rồi C04/C05 để xác định đối tác, mức tập trung và câu hỏi tiếp. C04A/B được chọn cho phép thử ấn tượng đầu vì kết nối với hai thị trường dẫn đầu trong Big Idea T34. M5 hỗ trợ cuộn/zoom qua trình xem. T31 chạy riêng trong Jupyter, có dropdown HS, range slider và toggle chiều. Ba hình cập nhật cùng bộ lọc, chú giải đối tác và chỉ số hiển thị trong ảnh. Các điểm trong hình ảnh widget không có tooltip dữ liệu riêng.
 
-Data card ghi nhận kim ngạch xuất khẩu BACI của P03 cao hơn WDI 24.8% năm 2024. Phạm vi USD hiện hành và cách xử lý đối tác tổng hợp ảnh hưởng cách diễn giải quy mô và tỷ trọng. Dữ liệu thương mại gộp chỉ hỗ trợ sàng lọc bước đầu. T32 cần thêm bằng chứng về nhu cầu, thuế, tiêu chuẩn và chi phí ở thị trường đích. [Data card](../../data/data_cards.md) · [Cây câu hỏi T07](../../docs/appendix/t07_question_tree.md) · [Big Idea T34](../../docs/appendix/t34_big_idea_v1.md) · [Sàng lọc T32](../../docs/appendix/t32_market_selection.md)
+Data card ghi nhận kim ngạch xuất khẩu BACI của P03 cao hơn WDI 24.8% năm 2024. Phạm vi USD hiện hành và cách xử lý đối tác tổng hợp ảnh hưởng cách diễn giải quy mô và tỷ trọng. Dữ liệu thương mại gộp chỉ hỗ trợ sàng lọc bước đầu. T32 cần thêm bằng chứng về nhu cầu, thuế, tiêu chuẩn và chi phí ở thị trường đích. [Data card](../../data/data_cards.md) - [Cây câu hỏi T07](../../docs/appendix/t07_question_tree.md) - [Big Idea T34](../../docs/appendix/t34_big_idea_v1.md) - [Sàng lọc T32](../../docs/appendix/t32_market_selection.md)
 
 ## Kiểm định theo bốn tầng
 

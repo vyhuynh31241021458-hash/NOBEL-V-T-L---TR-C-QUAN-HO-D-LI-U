@@ -1,4 +1,4 @@
-# Five-Second Test · C04A/B
+# Five-Second Test - C04A/B
 
 Chọn cặp C04A/B vì nó cho thấy đầu ra và nguồn cung tập trung vào hai thị trường khác nhau, một vế của Big Idea T34. Tiêu đề V1 của ô xuất khẩu nhấn mức tăng Trung Quốc, trong khi mục tiêu của phép thử là nhớ đúng hai đối tác đứng đầu năm 2024. Ở V1, riêng tiêu đề và khoảng thang khác nhau có thể dẫn sự chú ý sang hai con số không cùng ý nghĩa.
 
