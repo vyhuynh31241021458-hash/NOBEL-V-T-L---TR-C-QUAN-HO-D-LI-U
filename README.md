@@ -64,7 +64,7 @@ Hai lệnh `node` cần Node.js; lệnh lọc và dựng mạng quét bộ raw l
 
 Đây là thay đổi cấu trúc và đường dẫn, không thay quy tắc làm sạch, phân giá, phân loại hoặc tổng hợp. Giữ giả định so sánh Chapter HS2022–HS2002 trong T05 hiện có; việc di chuyển không xác nhận giả định này là đã được kiểm chứng.
 
-Snapshot nguồn có 398 bản ghi, không phải 350. Các tệp mã hóa riêng của Vy/Yến, bảng agreement, question tree T07, team agreement/interview insights T08, team log, AI log và makeover T11 chưa có trong snapshot này; nhóm bổ sung bản thật đúng tên/vị trí dự kiến. Không tạo nội dung hoặc bằng chứng giả. `evidence/interviews/` hiện chỉ là chỗ lưu.
+Snapshot nguồn có 398 bản ghi, không phải 350. Các tệp mã hóa riêng của Vy/Yến, bảng agreement, question tree T07, interview insights T08, team log, AI log và makeover T11 chưa có trong snapshot này; nhóm bổ sung bản thật đúng tên/vị trí dự kiến. Không tạo nội dung hoặc bằng chứng giả. `evidence/interviews/` hiện chỉ là chỗ lưu.
 
 `01_data.ipynb` hiện kiểm tra từ các đầu ra đã xử lý T01/T02/T04/BACI; các bước tái tạo raw được hướng dẫn riêng phía trên. Không mô tả notebook hiện tại là đã chạy toàn bộ raw BACI.
 
@@ -73,3 +73,5 @@ Xem [data card](data/data_cards.md), [từ điển dữ liệu](data/data_dictio
 ## Các mẫu cần nhóm bổ sung
 
 `t02_hs_agreement.csv` ghi mã HS của hai người mã hóa độc lập (Vy, Yến) cho 398 sản phẩm, mã chốt và ghi chú hòa giải; đồng thuận trước hòa giải: Section 387/398 (97.24%), Chapter 390/398 (97.99%). `docs/ai_log.csv` và `evidence/team_log.md` là mẫu trống để nhóm nhập lịch sử thật. `data/cleaning_log.csv` đã chứa phần T09; giữ bản nguồn T09 tại `data/survey/notes/t09_cleaning_log_additions.csv` để notebook chạy lại không mất nhật ký.
+
+Thỏa thuận nhóm T08B có bản Markdown kèm ảnh chữ ký để xem trong GitHub hoặc VS Code. [Thỏa thuận nhóm T08B](docs/appendix/t08_team_agreement.md)
