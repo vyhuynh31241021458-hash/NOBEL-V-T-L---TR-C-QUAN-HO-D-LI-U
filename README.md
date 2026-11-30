@@ -72,4 +72,4 @@ Xem [data card](data/data_cards.md), [từ điển dữ liệu](data/data_dictio
 
 ## Các mẫu cần nhóm bổ sung
 
-`t02_hs_agreement.csv` chỉ có tiêu đề cột; cần điền từ hai kết quả mã hóa độc lập thật, không suy ra mức đồng thuận từ bảng HS cuối. `docs/ai_log.csv` và `evidence/team_log.md` là mẫu trống để nhóm nhập lịch sử thật. `data/cleaning_log.csv` đã chứa phần T09; giữ bản nguồn T09 tại `data/survey/notes/t09_cleaning_log_additions.csv` để notebook chạy lại không mất nhật ký.
+`t02_hs_agreement.csv` ghi mã HS của hai người mã hóa độc lập (Vy, Yến) cho 398 sản phẩm, mã chốt và ghi chú hòa giải; đồng thuận trước hòa giải: Section 387/398 (97.24%), Chapter 390/398 (97.99%). `docs/ai_log.csv` và `evidence/team_log.md` là mẫu trống để nhóm nhập lịch sử thật. `data/cleaning_log.csv` đã chứa phần T09; giữ bản nguồn T09 tại `data/survey/notes/t09_cleaning_log_additions.csv` để notebook chạy lại không mất nhật ký.
