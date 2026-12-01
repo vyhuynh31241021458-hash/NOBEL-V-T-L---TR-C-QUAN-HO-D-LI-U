@@ -11,7 +11,7 @@
 
 Luồng đọc bắt đầu ở KPI/C01 để hiểu quy mô và xu hướng, qua C02 để thấy vai trò nhóm ngành, rồi C04/C05 để xác định đối tác, mức tập trung và câu hỏi tiếp. C04A/B được chọn cho phép thử ấn tượng đầu vì kết nối với hai thị trường dẫn đầu trong Big Idea T34. M5 hỗ trợ cuộn/zoom qua trình xem. T31 chạy riêng trong Jupyter, có dropdown HS, range slider và toggle chiều. Ba hình cập nhật cùng bộ lọc, chú giải đối tác và chỉ số hiển thị trong ảnh. Các điểm trong hình ảnh widget không có tooltip dữ liệu riêng.
 
-Data card ghi nhận kim ngạch xuất khẩu BACI của P03 cao hơn WDI 24.8% năm 2024. Phạm vi USD hiện hành và cách xử lý đối tác tổng hợp ảnh hưởng cách diễn giải quy mô và tỷ trọng. Dữ liệu thương mại gộp chỉ hỗ trợ sàng lọc bước đầu. T32 cần thêm bằng chứng về nhu cầu, thuế, tiêu chuẩn và chi phí ở thị trường đích. [Data card](../../data/data_cards.md) - [Cây câu hỏi T07](../../docs/appendix/t07_question_tree.md) - [Big Idea T34](../../docs/appendix/t34_big_idea_v1.md) - [Sàng lọc T32](../../docs/appendix/t32_market_selection.md)
+Data card ghi nhận kim ngạch xuất khẩu BACI của P03 cao hơn WDI 24.8% năm 2024. Phạm vi USD hiện hành và cách xử lý đối tác tổng hợp ảnh hưởng cách diễn giải quy mô và tỷ trọng. Dữ liệu thương mại gộp chỉ hỗ trợ sàng lọc bước đầu. T32 cần thêm bằng chứng về nhu cầu, thuế, tiêu chuẩn và chi phí ở thị trường đích. [Data card](../../data/data_cards.md) · [Cây câu hỏi T07](../../docs/appendix/t07_question_tree.md) · [Big Idea T34](../../docs/appendix/t34_big_idea_v1.md) · [Sàng lọc T32](../../docs/appendix/t32_market_selection.md)
 
 ## Kiểm định theo bốn tầng
 
@@ -19,7 +19,7 @@ Data card ghi nhận kim ngạch xuất khẩu BACI của P03 cao hơn WDI 24.8%
 | --- | --- | --- |
 | Nghiệp vụ | Đối chiếu phạm vi M5 với T07/T34 và bước tiếp theo của người dùng. | Số quốc gia giúp đặt câu hỏi. Sàng lọc theo cặp cần T31/T32 và kiểm tra rào cản. I09 bổ sung bước chuyển. Người gần khách hàng cần xác nhận tính hữu ích. |
 | Trừu tượng hóa dữ liệu và nhiệm vụ | Tra cứu, so theo năm, so chiều, diễn giải mức tập trung và tổng hợp. | Giữ USD danh nghĩa. Phân biệt % và pp, tập đối tác hợp lệ và sáu dòng hiển thị. Kiểm bằng bảng nguồn và tác vụ T1–T6. |
-| Mã hóa và tương tác | Đọc trục, dấu mốc, chú giải, nhãn và thông điệp. | Kiểm tra ảnh, Five-Second Test mô phỏng và checklist. V1 có nhãn sát trục, thang C04 lệch, thuật ngữ HHI cần diễn giải. V2 được xem lại ở 1440 px. Cần phiên người thật để đo hiểu và thời gian. |
+| Mã hóa và tương tác | Đọc trục, dấu mốc, chú giải, nhãn và thông điệp. | Đối chiếu ảnh V1 với checklist đồng đẳng P1–P8. V1 có nhãn sát trục, thang C04 lệch, thuật ngữ HHI cần diễn giải. V2 được xem lại ở 1440 px. Cần phiên người thật để đo hiểu và thời gian. |
 | Thuật toán và triển khai | Tái tạo số liệu và ảnh, kiểm callback T31. | M5 chạy các cell, khớp tham chiếu và CSV. Ba callback Python T31 chạy. Cell kiểm tra cuối có đường dẫn cũ, giao diện Jupyter chưa kiểm tra trực tiếp. |
 
 Kiểm định triển khai xác nhận được phép tính. Cần bằng chứng ở tầng nghiệp vụ và mã hóa để xác nhận khách hàng có hiểu đúng và dùng được kết quả. [Tamara Munzner, A Nested Model for Visualization Design and Validation (2009)](https://www.cs.ubc.ca/labs/imager/tr/2009/NestedModel/)

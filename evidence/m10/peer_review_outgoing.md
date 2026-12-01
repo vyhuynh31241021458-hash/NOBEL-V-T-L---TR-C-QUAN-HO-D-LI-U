@@ -1,4 +1,4 @@
-# P03 - Phiếu gửi nhóm đánh giá đồng đẳng
+# P03 · Phiếu gửi nhóm đánh giá đồng đẳng
 
 **Trạng thái:** bản nháp sẵn sàng gửi. Checklist đề xuất, chưa được đối chiếu với CP4 chính thức.
 
@@ -8,4 +8,4 @@ P03 phân tích xuất nhập khẩu hàng hóa Việt Nam 2005–2024. Người
 
 Xem cặp biểu đồ trong 5 giây và ghi điều nhớ được trước khi mở dashboard đầy đủ. Tiếp đó thử xác định nhóm hàng tăng tỷ trọng, mức thay đổi tỷ trọng NK từ Trung Quốc, luồng có HHI cao hơn và một thông tin cần bổ sung trước khi sàng lọc thị trường. Dành khoảng 15 phút. Trả phiếu với ít nhất một điểm tốt và hai phát hiện có thể kiểm chứng.
 
-**Khi thống nhất trao đổi:** nhóm nhận ___ - nhóm phản hồi ___ - phiên bản ___ - ngày gửi ___ - hạn phản hồi ___ - người tổng hợp ___.
+**Khi thống nhất trao đổi:** nhóm nhận ___ · nhóm phản hồi ___ · phiên bản ___ · ngày gửi ___ · hạn phản hồi ___ · người tổng hợp ___.

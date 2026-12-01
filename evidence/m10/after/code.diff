@@ -2,7 +2,7 @@
 +++ notebooks\m5_dashboard.ipynb
 @@ -1,19 +1,20 @@
  # Cell 0 (markdown)
- # Dashboard - Thương mại hàng hóa Việt Nam 2005–2024
+ # Dashboard · Thương mại hàng hóa Việt Nam 2005–2024
  Dữ liệu: `trade_year.csv`, `section_year.csv`, `partner_year.csv` (CEPII BACI HS2002 V202601). Style: `house_style`.
 +Bản V2 xuất PNG/PDF vào `outputs/dashboard/`. Xem quy trình và bằng chứng tại `evidence/m10/`.
  
@@ -43,20 +43,20 @@
          gridspec_kw=dict(left=.08,right=.975,top=.83,bottom=.15,hspace=.8,wspace=1.5))
 -    fig.suptitle(TITLE,y=.98,fontsize=17)
 +    fig.suptitle(TITLE,y=.98,fontsize=20)
-     fig.text(.5,.93,f"Việt Nam - {Y0}–{Y1} - Tỷ USD, giá hiện hành",va="top",**{**SUBTITLE,"color":VN})
+     fig.text(.5,.93,f"Việt Nam · {Y0}–{Y1} · Tỷ USD, giá hiện hành",va="top",**{**SUBTITLE,"color":VN})
      fig.text(.5,.90,KEY,va="top",fontsize=11.5,**ANNOTATION,color="#444444")
  
 @@ -123,7 +124,9 @@
          a.add_patch(Rectangle((0,0),.018,1,transform=a.transAxes,fc=col,ec="none"))
          a.text(.07,.80,lab,transform=a.transAxes,fontsize=11,color="#444444",va="center",fontfamily=KPI["fontfamily"])
          a.text(.07,.46,format_number(val,1,signed=signed),transform=a.transAxes,fontsize=24,color=col,va="center",**KPI)
--        sub="tỷ USD"+("" if np.isnan(gr) else f" - {'+' if gr>=0 else '−'}{abs(gr):.1f}% so với {Y1-1}")
+-        sub="tỷ USD"+("" if np.isnan(gr) else f" · {'+' if gr>=0 else '−'}{abs(gr):.1f}% so với {Y1-1}")
 +        balance_label = "Xuất siêu" if val > 0 else "Nhập siêu" if val < 0 else "Cân bằng"
-+        sub=(f"tỷ USD - {balance_label} (XK − NK)" if signed else
-+             f"tỷ USD - {format_number(gr,1,signed=True)}% so với {Y1-1}")
++        sub=(f"tỷ USD · {balance_label} (XK − NK)" if signed else
++             f"tỷ USD · {format_number(gr,1,signed=True)}% so với {Y1-1}")
          a.text(.07,.13,sub,transform=a.transAxes,fontsize=9.5,color="#555555",va="center",fontfamily=KPI["fontfamily"])
  
-     # A - C01A
+     # A · C01A
 @@ -131,8 +134,9 @@
      for fl,col in (("Export","export_bn"),("Import","import_bn")):
          a.plot(t.index,t[col],color=TRADE_FLOW_COLORS[fl],linestyle=TRADE_FLOW_LINESTYLES[fl],marker=TRADE_FLOW_MARKERS[fl],markersize=4,label=TRADE_FLOW_LABELS[fl])
@@ -68,15 +68,15 @@
 +    a.set(xlim=(Y0-1.4,Y1+1.6),ylim=(0,None),xlabel="Năm",ylabel="Kim ngạch (tỷ USD)"); a.set_xticks([Y0,2010,2015,2020,Y1]); declutter(a)
      a.set_title("Xuất khẩu tăng nhanh hơn nhập khẩu",fontsize=12); a.legend(loc="upper left")
  
-     # B - C02A
+     # B · C02A
 @@ -145,25 +149,38 @@
          bot+=v
      a.set(ylim=(0,1),xlabel="Năm",ylabel="Tỷ trọng xuất khẩu (%)"); a.set_xticks(pos,[format_year(y) for y in MILE])
      a.yaxis.set_major_locator(MultipleLocator(.25)); a.yaxis.set_major_formatter(FuncFormatter(lambda v,_:format_percent(v,0)))
 -    a.set_title("Phần XVI chiếm 54.9% xuất khẩu năm 2024",fontsize=12); a.legend(ncols=3,loc="upper center",bbox_to_anchor=(.5,-.22),fontsize=9)
-+    a.set_title(f"Máy móc, thiết bị điện - {format_percent(SH.loc[Y0,lead_g])} → {format_percent(SH.loc[Y1,lead_g])} xuất khẩu",fontsize=12); a.legend(ncols=3,loc="upper center",bbox_to_anchor=(.5,-.22),fontsize=9)
++    a.set_title(f"Máy móc, thiết bị điện · {format_percent(SH.loc[Y0,lead_g])} → {format_percent(SH.loc[Y1,lead_g])} xuất khẩu",fontsize=12); a.legend(ncols=3,loc="upper center",bbox_to_anchor=(.5,-.22),fontsize=9)
  
-     # C, D - C04A/B
+     # C, D · C04A/B
 +    # Dùng thang tỷ trọng chung và bảng số để tách hai mốc gần nhau.
 +    share_max = max(10, int(np.ceil(max(CX[[Y0,Y1]].max().max(), CM[[Y0,Y1]].max().max()) * 10)) * 10)
 +
@@ -113,14 +113,14 @@
 +        a.set_xticks(np.linspace(0,share_max,6))
 +        a.xaxis.set_major_formatter(FuncFormatter(lambda v,_:format_number(v,0)+"%"))
 +        a.spines["bottom"].set_bounds(0,share_max)
-+        a.text(.5,-.22,"Tỷ trọng trong từng chiều - pp = điểm phần trăm",
++        a.text(.5,-.22,"Tỷ trọng trong từng chiều · pp = điểm phần trăm",
 +               transform=a.transAxes,fontsize=9,**ANNOTATION,color="#444444")
 +        a.set_title(title,fontsize=12,pad=10)
 +
-+    dumb(ax["C"],CX,"Export",f"Xuất khẩu {Y1} - {lead_x} đứng đầu")
-+    dumb(ax["D"],CM,"Import",f"Nhập khẩu {Y1} - {lead_m} dẫn đầu ({format_percent(CM.loc[lead_m,Y1])})")
++    dumb(ax["C"],CX,"Export",f"Xuất khẩu {Y1} · {lead_x} đứng đầu")
++    dumb(ax["D"],CM,"Import",f"Nhập khẩu {Y1} · {lead_m} dẫn đầu ({format_percent(CM.loc[lead_m,Y1])})")
  
-     # E - C05A
+     # E · C05A
      a=ax["E"]
 @@ -172,11 +189,11 @@
          for y_ in (Y0,Y1): a.annotate(format_number(v.loc[y_]),(y_,v.loc[y_]),xytext=(0,8 if fl=="Import" else -15),textcoords="offset points",ha="center",color=TRADE_FLOW_COLORS[fl],**DIRECT_LABEL)
@@ -129,12 +129,12 @@
 -    a.set_title("HHI nhập khẩu tăng từ 877 lên 2,298 điểm",fontsize=12); a.legend(loc="upper left")
 -    a.text(.5,-.30,"HHI càng cao, thương mại càng tập trung vào ít đối tác.",transform=a.transAxes,fontsize=10,**ANNOTATION,color="#444444")
 -
--    fig.text(.5,.055,"Nguồn - CEPII BACI HS2002 V202601 - trade_year.csv, section_year.csv, partner_year.csv. Tỷ trọng đối tác tính trên các đối tác hợp lệ (loại nhóm gộp World, Other Asia nes).\nHHI = tổng bình phương tỷ trọng (%) của từng đối tác. Phần HS: Top 5 xuất khẩu theo tổng 5 năm mốc, còn lại gộp Khác.",va="top",**SOURCE)
+-    fig.text(.5,.055,"Nguồn · CEPII BACI HS2002 V202601 · trade_year.csv, section_year.csv, partner_year.csv. Tỷ trọng đối tác tính trên các đối tác hợp lệ (loại nhóm gộp World, Other Asia nes).\nHHI = tổng bình phương tỷ trọng (%) của từng đối tác. Phần HS: Top 5 xuất khẩu theo tổng 5 năm mốc, còn lại gộp Khác.",va="top",**SOURCE)
 -    fig.savefig(OUT/"dashboard_v1.png",dpi=300); fig.savefig(OUT/"dashboard_v1.pdf")
 +    a.set_title("Nhập khẩu tập trung hơn xuất khẩu",fontsize=12); a.legend(loc="upper left")
 +    a.text(.5,-.30,"Chỉ số tập trung đối tác (HHI) càng cao,\ntỷ trọng càng dồn vào ít đối tác.",transform=a.transAxes,fontsize=9,**ANNOTATION,color="#444444")
 +
-+    fig.text(.5,.062,"Nguồn - CEPII BACI HS2002 V202601 - trade_year.csv, section_year.csv, partner_year.csv. Tỷ trọng đối tác loại nhóm gộp World và Other Asia nes.\nBiểu đồ đối tác hiển thị sáu nước/vùng lãnh thổ theo tổng kim ngạch hai năm mốc ở từng chiều.\nHHI = tổng bình phương tỷ trọng (%) của tất cả đối tác hợp lệ. Phần HS: Top 5 xuất khẩu theo tổng 5 năm mốc, còn lại gộp Khác.\nTổng quan cấp quốc gia. Để sàng lọc cặp sản phẩm–thị trường, cần phân tích ở cấp chương HS và kiểm tra rào cản thị trường (T31/T32).",va="top",**SOURCE)
++    fig.text(.5,.062,"Nguồn · CEPII BACI HS2002 V202601 · trade_year.csv, section_year.csv, partner_year.csv. Tỷ trọng đối tác loại nhóm gộp World và Other Asia nes.\nBiểu đồ đối tác hiển thị sáu nước/vùng lãnh thổ theo tổng kim ngạch hai năm mốc ở từng chiều.\nHHI = tổng bình phương tỷ trọng (%) của tất cả đối tác hợp lệ. Phần HS: Top 5 xuất khẩu theo tổng 5 năm mốc, còn lại gộp Khác.\nTổng quan cấp quốc gia. Để sàng lọc cặp sản phẩm–thị trường, cần phân tích ở cấp chương HS và kiểm tra rào cản thị trường (T31/T32).",va="top",**SOURCE)
 +    fig.savefig(OUT/"dashboard_v2.png",dpi=300); fig.savefig(OUT/"dashboard_v2.pdf")
  plt.show()
  
