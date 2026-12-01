@@ -1,4 +1,4 @@
-# P03 - Self-review dashboard V1
+# P03 · Self-review dashboard V1
 
 Phiếu dùng checklist đề xuất trong [biểu mẫu phản hồi](peer_review_incoming.md). Căn cứ là notebook, PNG V1, CSV và lần chạy đối chiếu. Các dòng dưới là kiểm tra nội bộ trực tiếp.
 
